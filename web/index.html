@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Bet Copier">
+<meta name="robots" content="noindex"><title>Bet Copier</title>
+<style>
+:root{--bg:#f4f4f1;--card:#fff;--ink:#17181a;--dim:#6b6f76;--green:#0a7d32;--blue:#0b57d0;--amber:#b26a00;--red:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#101113;--card:#1a1c1f;--ink:#eceef0;--dim:#9aa0a8;--green:#4cc771;--blue:#7fb0ff;--amber:#f0ae47;--red:#ff8078}}
+body{font:16px/1.4 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:env(safe-area-inset-top) 14px 40px;max-width:620px;margin-inline:auto}
+h1{font-size:34px;margin:18px 0 0}h2{font-size:15px;color:var(--dim);margin:26px 0 8px}
+.dim{color:var(--dim);font-size:13px}a{color:var(--blue);text-decoration:none}
+.card{background:var(--card);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.tag{font-weight:700;font-size:13px;margin-right:8px}
+.STRONG,.WON,.ADD{color:var(--green)}.GOOD{color:var(--blue)}.SELL{color:var(--amber)}.LOST{color:var(--red)}
+.pick{font-weight:600;font-size:17px;margin:4px 0}
+</style></head><body>
+<h1 id="value">…</h1><div id="head" class="dim"></div>
+<h2>Open picks, strongest first</h2><div id="open"></div>
+<h2>Latest moves</h2><div id="log"></div>
+<p class="dim">Paper money only. Not financial advice. The price may have moved since a pick was made.</p>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+function card(kind,market,link,outcome,detail,times){
+  const c=el('div','card');c.append(el('span','tag '+kind,kind));
+  const m=el(link?'a':'span','',market);if(link&&link.startsWith('https://polymarket.com/'))m.href=link;c.append(m);
+  c.append(el('div','pick',outcome),el('div','',detail),el('div','dim',times));return c}
+async function load(){
+  try{
+    const d=await (await fetch('data.json?'+Date.now(),{cache:'no-store'})).json();
+    $('value').textContent='$'+d.value.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+    $('head').textContent='Paper bankroll, started at $'+d.start.toLocaleString()+' · 1 unit = $'+d.unit+' · checked '+d.updated;
+    $('open').replaceChildren(...d.open.map(p=>card(p.tier,p.market,p.link,p.outcome,p.detail,p.times)));
+    $('log').replaceChildren(...d.log.map(e=>card(e.kind,e.market,e.link,e.outcome,e.detail,e.times)));
+    if(!d.open.length)$('open').append(el('div','card dim','No open picks yet.'));
+    if(!d.log.length)$('log').append(el('div','card dim','Nothing yet.'));
+  }catch(e){$('head').textContent='Could not load. Pull down or reopen to retry.'}
+}
+load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});setInterval(load,120000);
+</script></body></html>

@@ -1,0 +1,77 @@
+# Checks the followed Polymarket wallets, emails new moves, and commits
+# state/state.json so the next run knows what it has already seen.
+#
+# Secrets (Settings → Secrets and variables → Actions):
+#   ALERT_EMAIL         the Gmail address that sends and receives the alerts
+#   GMAIL_APP_PASSWORD  a Google app password for that address
+name: Watch wallets
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print moves only, no email"
+        type: boolean
+        default: false
+      test_email:
+        description: "Send one test email and stop"
+        type: boolean
+        default: false
+  schedule:
+    # Every 10 minutes, 8 AM to midnight New York. Cron is UTC, so this covers both
+    # EST and EDT; the "Quiet hours" step skips the extra hour. GitHub can run late.
+    - cron: "3-53/10 0-4,12-23 * * *"
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+    steps:
+      - name: Quiet hours (midnight to 8 AM New York)
+        id: hours
+        run: |
+          h=$(TZ=America/New_York date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" -lt 8 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Quiet hours ($h:00 NY), skipping."; fi
+      - uses: actions/checkout@v4
+        if: steps.hours.outputs.skip != '1'
+        with:
+          ref: ${{ github.ref_name }}  # latest state.json, even if this run waited behind another
+
+      - uses: actions/setup-python@v5
+        if: steps.hours.outputs.skip != '1'
+        with:
+          python-version: "3.12"
+      - name: Check wallets
+        if: steps.hours.outputs.skip != '1'
+        env:
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python tracker.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.test_email && '--test-email' || '' }}
+      - name: Upload phone page
+        if: steps.hours.outputs.skip != '1' && hashFiles('_site/index.html') != ''
+        id: page
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publish phone page
+        if: steps.page.outcome == 'success'
+        uses: actions/deploy-pages@v4
+      - name: Save state
+        if: always() && steps.hours.outputs.skip != '1'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          [ -d state ] || exit 0
+          git add state/
+          git diff --cached --quiet || (git commit -m "state: $(date -u +%FT%TZ)" && git push)

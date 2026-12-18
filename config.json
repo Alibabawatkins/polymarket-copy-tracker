@@ -1,0 +1,21 @@
+{
+  "_help": "mode 'leaderboard' follows the top traders (list refreshed every refresh_days); mode 'wallets' follows only the addresses in wallets. min_usd hides small trades. tags limits alerts to those Polymarket categories (empty list = everything).",
+  "mode": "leaderboard",
+  "leaderboard": {
+    "timePeriod": "MONTH",
+    "orderBy": "PNL",
+    "limit": 20,
+    "refresh_days": 7
+  },
+  "wallets": [],
+  "min_usd": 1000,
+  "tags": ["sports"],
+  "max_month_volume": 100000000,
+  "paper": {
+    "bankroll": 1000,
+    "unit": 10,
+    "stake": { "STRONG": 20, "GOOD": 10, "OTHER": 10 },
+    "min_price": 0.2,
+    "max_chase": 0.05
+  }
+}
