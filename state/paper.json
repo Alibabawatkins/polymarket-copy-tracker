@@ -555,6 +555,52 @@
      "name": "skk1ch"
     }
    }
+  },
+  {
+   "bet_at": 1797710082,
+   "closed_at": 1797720965,
+   "condition": "0x02536cc93c0a469d51ae434c4f4b2082f8000300000000000000000000000200",
+   "entry": 0.31,
+   "held": 301544.5022,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/sea-rom-juv-2026-12-19",
+   "market": "Will Juventus FC win on 2026-12-19?",
+   "opened": 1797710392,
+   "outcome": "Yes",
+   "proceeds": 32.25806451612903,
+   "profit": 22.26,
+   "shares": 0.0,
+   "starts": "2026-12-19T19:45:00Z",
+   "tier": "OTHER",
+   "token": "1052024817420836888947313785825833967661024503049155843782512028365635977728",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1797698746,
+   "closed_at": 1797720965,
+   "condition": "0x010180ccdb2c08a0cf263b39cae439ac0d000000000000000000000000000000",
+   "entry": 0.4,
+   "held": 60384.1255,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-bos-nj-2026-12-19",
+   "market": "Boston Bruins vs. New Jersey Devils",
+   "opened": 1797699144,
+   "outcome": "Boston Bruins",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-19T17:00:00Z",
+   "tier": "OTHER",
+   "token": "454968642091060354062693172853268231283651566172315319951174854459185430528",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
   }
  ],
  "log": [
@@ -688,45 +734,24 @@
   }
  ],
  "positions": {
-  "1052024817420836888947313785825833967661024503049155843782512028365635977728": {
-   "bet_at": 1797710082,
-   "condition": "0x02536cc93c0a469d51ae434c4f4b2082f8000300000000000000000000000200",
-   "entry": 0.31,
-   "held": 301544.5022,
+  "790549406631331178337726866101207255504320355249462644382846435641490669568": {
+   "bet_at": 1797718913,
+   "condition": "0x01bf6f633709bb68d6a1ea1ca403a049d1000000000000000000000000000000",
+   "entry": 0.6,
+   "held": 232846.357,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/sea-rom-juv-2026-12-19",
-   "market": "Will Juventus FC win on 2026-12-19?",
-   "opened": 1797710392,
-   "outcome": "Yes",
+   "link": "https://polymarket.com/event/nba-por-cha-2026-12-19",
+   "market": "Trail Blazers vs. Hornets",
+   "opened": 1797720973,
+   "outcome": "Trail Blazers",
    "proceeds": 0.0,
-   "shares": 32.25806451612903,
-   "starts": "2026-12-19T19:45:00Z",
+   "shares": 16.666666666666668,
+   "starts": "2026-12-19T23:00:00Z",
    "tier": "OTHER",
-   "token": "1052024817420836888947313785825833967661024503049155843782512028365635977728",
+   "token": "790549406631331178337726866101207255504320355249462644382846435641490669568",
    "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
-    }
-   }
-  },
-  "454968642091060354062693172853268231283651566172315319951174854459185430528": {
-   "bet_at": 1797698746,
-   "condition": "0x010180ccdb2c08a0cf263b39cae439ac0d000000000000000000000000000000",
-   "entry": 0.4,
-   "held": 60384.1255,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nhl-bos-nj-2026-12-19",
-   "market": "Boston Bruins vs. New Jersey Devils",
-   "opened": 1797699144,
-   "outcome": "Boston Bruins",
-   "proceeds": 0.0,
-   "shares": 25.0,
-   "starts": "2026-12-19T17:00:00Z",
-   "tier": "OTHER",
-   "token": "454968642091060354062693172853268231283651566172315319951174854459185430528",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
+    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
+     "name": "fantasy7788"
     }
    }
   }
