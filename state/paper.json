@@ -509,9 +509,63 @@
      "name": "Robloxlegend2008"
     }
    }
+  },
+  {
+   "bet_at": 1797697069,
+   "closed_at": 1797710384,
+   "condition": "0x01ccf515e558ffc771a506ff586748f478000000000000000000000000000000",
+   "entry": 0.27,
+   "held": 763065.2954,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cs2-ice-hero-2026-12-19",
+   "market": "Counter-Strike: Inner Circle Esports vs Heroic - Map 2 Winner",
+   "opened": 1797699140,
+   "outcome": "Inner Circle Esports",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-19T15:40:00Z",
+   "tier": "GOOD",
+   "token": "814441167965027403391426140960523595432947076428666689958376165011261227008",
+   "traders": {
+    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
+     "name": "fantasy7788"
+    }
+   }
+  },
+  {
+   "bet_at": 1797699076,
+   "closed_at": 1797710384,
+   "condition": "0x01fa1708a5967d49468fe4edfdba1ce6d7000000000000000000000000000000",
+   "entry": 0.27,
+   "held": 33655.1641,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets",
+   "market": "Manchester City FC vs. Hull City AFC: O/U 3.5",
+   "opened": 1797699141,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-19T15:00:00Z",
+   "tier": "OTHER",
+   "token": "894183588061847864366995318264559556095391452107029650072127426673697095680",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "-10.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/cs2-ice-hero-2026-12-19",
+   "market": "Counter-Strike: Inner Circle Esports vs Heroic - Map 2 Winner",
+   "outcome": "Inner Circle Esports",
+   "times": "Game started Sat Dec 19, 10:40 AM ET \u00b7 They bet Sat Dec 19, 11:17 AM ET"
+  },
   {
    "detail": "+2.82",
    "kind": "WON",
@@ -634,6 +688,27 @@
   }
  ],
  "positions": {
+  "1052024817420836888947313785825833967661024503049155843782512028365635977728": {
+   "bet_at": 1797710082,
+   "condition": "0x02536cc93c0a469d51ae434c4f4b2082f8000300000000000000000000000200",
+   "entry": 0.31,
+   "held": 301544.5022,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/sea-rom-juv-2026-12-19",
+   "market": "Will Juventus FC win on 2026-12-19?",
+   "opened": 1797710392,
+   "outcome": "Yes",
+   "proceeds": 0.0,
+   "shares": 32.25806451612903,
+   "starts": "2026-12-19T19:45:00Z",
+   "tier": "OTHER",
+   "token": "1052024817420836888947313785825833967661024503049155843782512028365635977728",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
   "454968642091060354062693172853268231283651566172315319951174854459185430528": {
    "bet_at": 1797698746,
    "condition": "0x010180ccdb2c08a0cf263b39cae439ac0d000000000000000000000000000000",
@@ -652,48 +727,6 @@
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "814441167965027403391426140960523595432947076428666689958376165011261227008": {
-   "bet_at": 1797697069,
-   "condition": "0x01ccf515e558ffc771a506ff586748f478000000000000000000000000000000",
-   "entry": 0.27,
-   "held": 763065.2954,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/cs2-ice-hero-2026-12-19",
-   "market": "Counter-Strike: Inner Circle Esports vs Heroic - Map 2 Winner",
-   "opened": 1797699140,
-   "outcome": "Inner Circle Esports",
-   "proceeds": 0.0,
-   "shares": 37.03703703703704,
-   "starts": "2026-12-19T15:40:00Z",
-   "tier": "GOOD",
-   "token": "814441167965027403391426140960523595432947076428666689958376165011261227008",
-   "traders": {
-    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
-     "name": "fantasy7788"
-    }
-   }
-  },
-  "894183588061847864366995318264559556095391452107029650072127426673697095680": {
-   "bet_at": 1797699076,
-   "condition": "0x01fa1708a5967d49468fe4edfdba1ce6d7000000000000000000000000000000",
-   "entry": 0.27,
-   "held": 33655.1641,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets",
-   "market": "Manchester City FC vs. Hull City AFC: O/U 3.5",
-   "opened": 1797699141,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 37.03703703703704,
-   "starts": "2026-12-19T15:00:00Z",
-   "tier": "OTHER",
-   "token": "894183588061847864366995318264559556095391452107029650072127426673697095680",
-   "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
     }
    }
   }
