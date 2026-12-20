@@ -624,6 +624,75 @@
      "name": "fantasy7788"
     }
    }
+  },
+  {
+   "bet_at": 1797730554,
+   "closed_at": 1797786432,
+   "condition": "0x013fa9fcb59e00ba8509a877a8363a2ea7000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 191549.6299,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
+   "market": "Lakers vs. Nuggets: O/U 233.5",
+   "opened": 1797731175,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T02:00:00Z",
+   "tier": "OTHER",
+   "token": "564797421829995721204413416322205600755779772141574873750282000017729257472",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797729516,
+   "closed_at": 1797786432,
+   "condition": "0x0140e017b7ae07e1d59a4da28b5826813c000000000000000000000000000000",
+   "entry": 0.45,
+   "held": 27417.1899,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
+   "market": "Lakers vs. Nuggets: O/U 235.5",
+   "opened": 1797731175,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T02:00:00Z",
+   "tier": "OTHER",
+   "token": "566937691333278905960917885910911123434420807091330978680289187428497883136",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797731115,
+   "closed_at": 1797786432,
+   "condition": "0x01dbc6f8caeb4508eff85f68e2ac86fa47000000000000000000000000000000",
+   "entry": 0.33,
+   "held": 453986.8714,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
+   "market": "Lakers vs. Nuggets",
+   "opened": 1797731174,
+   "outcome": "Lakers",
+   "proceeds": 30.3030303030303,
+   "profit": 20.3,
+   "shares": 0.0,
+   "starts": "2026-12-20T02:00:00Z",
+   "tier": "OTHER",
+   "token": "840625608983037786157740119476513106804770220077072468898183854054193496064",
+   "traders": {
+    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
+     "name": "fantasy7788"
+    }
+   }
   }
  ],
  "log": [
@@ -757,66 +826,150 @@
   }
  ],
  "positions": {
-  "564797421829995721204413416322205600755779772141574873750282000017729257472": {
-   "bet_at": 1797730554,
-   "condition": "0x013fa9fcb59e00ba8509a877a8363a2ea7000000000000000000000000000000",
-   "entry": 0.49,
-   "held": 191549.6299,
+  "471303924021427642235622837531964974413040134549954729334250001454820491265": {
+   "bet_at": 1797783650,
+   "condition": "0x010abfa223634d188aec240d830203ebb0000000000000000000000000000000",
+   "entry": 0.89,
+   "held": 147050.6878,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
-   "market": "Lakers vs. Nuggets: O/U 233.5",
-   "opened": 1797731175,
-   "outcome": "Over",
+   "link": "https://polymarket.com/event/nfl-mia-gb-2026-12-20",
+   "market": "Dolphins vs. Packers",
+   "opened": 1797786443,
+   "outcome": "Packers",
+   "proceeds": 0.0,
+   "shares": 11.235955056179774,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "471303924021427642235622837531964974413040134549954729334250001454820491265",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "502801344260148199930379869868677270426377013572281014586294502837916270593": {
+   "bet_at": 1797785865,
+   "condition": "0x011c93526314d22bfdb70273f9b63462f8000000000000000000000000000000",
+   "entry": 0.43,
+   "held": 6202.02,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
+   "market": "Colts vs. Titans: O/U 44.5",
+   "opened": 1797786441,
+   "outcome": "Under",
+   "proceeds": 0.0,
+   "shares": 23.25581395348837,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "502801344260148199930379869868677270426377013572281014586294502837916270593",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "522208814192975350463603543388603627231765737503161387707657516091600535553": {
+   "bet_at": 1797783795,
+   "condition": "0x01278f49749a2f95097b3e67358089d1d8000000000000000000000000000000",
+   "entry": 0.73,
+   "held": 33332.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-no-tb-2026-12-20",
+   "market": "Saints vs. Buccaneers",
+   "opened": 1797786442,
+   "outcome": "Buccaneers",
+   "proceeds": 0.0,
+   "shares": 13.698630136986301,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "522208814192975350463603543388603627231765737503161387707657516091600535553",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "638245754848030083886003274667706795487700571508072604001821545178427555841": {
+   "bet_at": 1797785580,
+   "condition": "0x01693bfacb9a62ce7219edc8d19b977506000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 2942.22,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market": "Bengals vs. Panthers: O/U 56.5",
+   "opened": 1797786442,
+   "outcome": "Under",
+   "proceeds": 0.0,
+   "shares": 20.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "638245754848030083886003274667706795487700571508072604001821545178427555841",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "680935128138880541549621550097884334514234116661835270665771639327149785089": {
+   "bet_at": 1797785856,
+   "condition": "0x01816547a7b5dac85b5d76478b5a391073000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 16699.73,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
+   "market": "Colts vs. Titans: O/U 46.5",
+   "opened": 1797786441,
+   "outcome": "Under",
    "proceeds": 0.0,
    "shares": 20.408163265306122,
-   "starts": "2026-12-20T02:00:00Z",
+   "starts": "2026-12-20T18:00:00Z",
    "tier": "OTHER",
-   "token": "564797421829995721204413416322205600755779772141574873750282000017729257472",
+   "token": "680935128138880541549621550097884334514234116661835270665771639327149785089",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "566937691333278905960917885910911123434420807091330978680289187428497883136": {
-   "bet_at": 1797729516,
-   "condition": "0x0140e017b7ae07e1d59a4da28b5826813c000000000000000000000000000000",
-   "entry": 0.45,
-   "held": 27417.1899,
+  "779086415524923664319024867466329876732344482648294133826882117539905667073": {
+   "bet_at": 1797785681,
+   "condition": "0x01b8f2813e6b075fd3656aaa88fa043356000000000000000000000000000000",
+   "entry": 0.44,
+   "held": 168518.81,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
-   "market": "Lakers vs. Nuggets: O/U 235.5",
-   "opened": 1797731175,
-   "outcome": "Over",
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market": "Bengals vs. Panthers: O/U 54.5",
+   "opened": 1797786441,
+   "outcome": "Under",
    "proceeds": 0.0,
-   "shares": 22.22222222222222,
-   "starts": "2026-12-20T02:00:00Z",
+   "shares": 22.727272727272727,
+   "starts": "2026-12-20T18:00:00Z",
    "tier": "OTHER",
-   "token": "566937691333278905960917885910911123434420807091330978680289187428497883136",
+   "token": "779086415524923664319024867466329876732344482648294133826882117539905667073",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "840625608983037786157740119476513106804770220077072468898183854054193496064": {
-   "bet_at": 1797731115,
-   "condition": "0x01dbc6f8caeb4508eff85f68e2ac86fa47000000000000000000000000000000",
-   "entry": 0.33,
-   "held": 453986.8714,
+  "900847879095194294362100873866992590332044347818722343031180932709944918017": {
+   "bet_at": 1797783756,
+   "condition": "0x01fddca0f0928c123768b07d2ccff0e69d000000000000000000000000000000",
+   "entry": 0.58,
+   "held": 49999.9999,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-lal-den-2026-12-19",
-   "market": "Lakers vs. Nuggets",
-   "opened": 1797731174,
-   "outcome": "Lakers",
+   "link": "https://polymarket.com/event/nfl-bal-pit-2026-12-20",
+   "market": "Ravens vs. Steelers",
+   "opened": 1797786442,
+   "outcome": "Steelers",
    "proceeds": 0.0,
-   "shares": 30.3030303030303,
-   "starts": "2026-12-20T02:00:00Z",
+   "shares": 17.24137931034483,
+   "starts": "2026-12-20T18:00:00Z",
    "tier": "OTHER",
-   "token": "840625608983037786157740119476513106804770220077072468898183854054193496064",
+   "token": "900847879095194294362100873866992590332044347818722343031180932709944918017",
    "traders": {
-    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
-     "name": "fantasy7788"
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
     }
    }
   }
