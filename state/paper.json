@@ -1,5 +1,5 @@
 {
- "cash": 972.069762069762,
+ "cash": 952.069762069762,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -693,9 +693,270 @@
      "name": "fantasy7788"
     }
    }
+  },
+  {
+   "bet_at": 1797783650,
+   "closed_at": 1797810665,
+   "condition": "0x010abfa223634d188aec240d830203ebb0000000000000000000000000000000",
+   "entry": 0.89,
+   "held": 147050.6878,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-mia-gb-2026-12-20",
+   "market": "Dolphins vs. Packers",
+   "opened": 1797786443,
+   "outcome": "Packers",
+   "proceeds": 11.235955056179774,
+   "profit": 1.24,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "471303924021427642235622837531964974413040134549954729334250001454820491265",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797785865,
+   "closed_at": 1797810665,
+   "condition": "0x011c93526314d22bfdb70273f9b63462f8000000000000000000000000000000",
+   "entry": 0.43,
+   "held": 6202.02,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
+   "market": "Colts vs. Titans: O/U 44.5",
+   "opened": 1797786441,
+   "outcome": "Under",
+   "proceeds": 23.25581395348837,
+   "profit": 13.26,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "502801344260148199930379869868677270426377013572281014586294502837916270593",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797783795,
+   "closed_at": 1797810665,
+   "condition": "0x01278f49749a2f95097b3e67358089d1d8000000000000000000000000000000",
+   "entry": 0.73,
+   "held": 33332.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-no-tb-2026-12-20",
+   "market": "Saints vs. Buccaneers",
+   "opened": 1797786442,
+   "outcome": "Buccaneers",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "522208814192975350463603543388603627231765737503161387707657516091600535553",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797785580,
+   "closed_at": 1797810665,
+   "condition": "0x01693bfacb9a62ce7219edc8d19b977506000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 2942.22,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market": "Bengals vs. Panthers: O/U 56.5",
+   "opened": 1797786442,
+   "outcome": "Under",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "638245754848030083886003274667706795487700571508072604001821545178427555841",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797797021,
+   "closed_at": 1797810665,
+   "condition": "0x01775b32872affb5ca002ffe2b9156b3e4000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 8176.9899,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
+   "market": "Rockets vs. Raptors: O/U 223.5",
+   "opened": 1797798873,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T20:30:00Z",
+   "tier": "OTHER",
+   "token": "663197070441633505847219418420255173813646809893826111679050307830198304768",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797785856,
+   "closed_at": 1797810665,
+   "condition": "0x01816547a7b5dac85b5d76478b5a391073000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 20747.33,
+   "invested": 12.423751761256021,
+   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
+   "market": "Colts vs. Titans: O/U 46.5",
+   "opened": 1797786441,
+   "outcome": "Under",
+   "proceeds": 24.44774953406616,
+   "profit": 12.02,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "680935128138880541549621550097884334514234116661835270665771639327149785089",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797798594,
+   "closed_at": 1797810666,
+   "condition": "0x018dc4d5bab21448299f25523c39849f3f000000000000000000000000000000",
+   "entry": 0.76,
+   "held": 101270.84,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
+   "market": "Rockets vs. Raptors",
+   "opened": 1797798873,
+   "outcome": "Rockets",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T20:30:00Z",
+   "tier": "OTHER",
+   "token": "702796789130973427318383319129176658954332367007259724201055073274630766592",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797785681,
+   "closed_at": 1797810666,
+   "condition": "0x01b8f2813e6b075fd3656aaa88fa043356000000000000000000000000000000",
+   "entry": 0.44,
+   "held": 168518.81,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market": "Bengals vs. Panthers: O/U 54.5",
+   "opened": 1797786441,
+   "outcome": "Under",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "779086415524923664319024867466329876732344482648294133826882117539905667073",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797796544,
+   "closed_at": 1797810666,
+   "condition": "0x01e83d0486dbec678916ea8b1a74517570000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 72605.02,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-was-bkn-2026-12-20",
+   "market": "Wizards vs. Nets: O/U 219.5",
+   "opened": 1797798874,
+   "outcome": "Under",
+   "proceeds": 20.408163265306122,
+   "profit": 10.41,
+   "shares": 0.0,
+   "starts": "2026-12-20T20:00:00Z",
+   "tier": "OTHER",
+   "token": "862642496181110791211589954040907309499067761811155059131052581933132283905",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797783756,
+   "closed_at": 1797810666,
+   "condition": "0x01fddca0f0928c123768b07d2ccff0e69d000000000000000000000000000000",
+   "entry": 0.58,
+   "held": 49999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-bal-pit-2026-12-20",
+   "market": "Ravens vs. Steelers",
+   "opened": 1797786442,
+   "outcome": "Steelers",
+   "proceeds": 8.620689655172415,
+   "profit": -1.38,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "900847879095194294362100873866992590332044347818722343031180932709944918017",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797786861,
+   "closed_at": 1797810666,
+   "condition": "0x01fde6d635b8cea722ae53ca5ae8ca0f09000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 5603.2456,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-jax-hou-2026-12-20",
+   "market": "Jaguars vs. Texans: O/U 38.5",
+   "opened": 1797798876,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-20T18:00:00Z",
+   "tier": "OTHER",
+   "token": "900918332718122970099712827936012489218588917054725252239166989971010617344",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "2 units ($20) at 46\u00a2 (they paid 46\u00a2) \u00b7 2 traders agree, 3x their usual size, track record -41% \u00b7 0x4924\u20263782, Robloxlegend2008",
+   "kind": "STRONG",
+   "link": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
+   "market": "Anaheim Ducks vs. Edmonton Oilers",
+   "outcome": "Anaheim Ducks",
+   "times": "Game starts Sun Dec 20, 7:00 PM ET \u00b7 They bet Sun Dec 20, 6:42 PM ET"
+  },
   {
    "detail": "-10.00",
    "kind": "LOST",
@@ -826,231 +1087,339 @@
   }
  ],
  "positions": {
-  "471303924021427642235622837531964974413040134549954729334250001454820491265": {
-   "bet_at": 1797783650,
-   "condition": "0x010abfa223634d188aec240d830203ebb0000000000000000000000000000000",
-   "entry": 0.89,
-   "held": 147050.6878,
+  "480172328702810467297089652911857582439458995549643603384775816701036986368": {
+   "bet_at": 1797806045,
+   "condition": "0x010fc4958cd63727ac08a7fc5a8e48cb53000000000000000000000000000000",
+   "entry": 0.35,
+   "held": 19235.715,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-mia-gb-2026-12-20",
-   "market": "Dolphins vs. Packers",
-   "opened": 1797786443,
-   "outcome": "Packers",
+   "link": "https://polymarket.com/event/nba-sac-mia-2026-12-20",
+   "market": "Kings vs. Heat: O/U 234.5",
+   "opened": 1797810677,
+   "outcome": "Over",
    "proceeds": 0.0,
-   "shares": 11.235955056179774,
-   "starts": "2026-12-20T18:00:00Z",
+   "shares": 28.571428571428573,
+   "starts": "2026-12-20T23:00:00Z",
    "tier": "OTHER",
-   "token": "471303924021427642235622837531964974413040134549954729334250001454820491265",
+   "token": "480172328702810467297089652911857582439458995549643603384775816701036986368",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "502801344260148199930379869868677270426377013572281014586294502837916270593": {
-   "bet_at": 1797785865,
-   "condition": "0x011c93526314d22bfdb70273f9b63462f8000000000000000000000000000000",
+  "533359171818083204610329188259618181859736423399345499237523281574365233152": {
+   "bet_at": 1797807560,
+   "condition": "0x012ddedf34d229bf5b6c52bec075c41a2d000000000000000000000000000000",
    "entry": 0.43,
-   "held": 6202.02,
+   "held": 9986.8518,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
-   "market": "Colts vs. Titans: O/U 44.5",
-   "opened": 1797786441,
-   "outcome": "Under",
+   "link": "https://polymarket.com/event/nba-uta-cle-2026-12-20",
+   "market": "Jazz vs. Cavaliers: O/U 239.5",
+   "opened": 1797810674,
+   "outcome": "Over",
    "proceeds": 0.0,
    "shares": 23.25581395348837,
-   "starts": "2026-12-20T18:00:00Z",
+   "starts": "2026-12-20T23:00:00Z",
    "tier": "OTHER",
-   "token": "502801344260148199930379869868677270426377013572281014586294502837916270593",
+   "token": "533359171818083204610329188259618181859736423399345499237523281574365233152",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "522208814192975350463603543388603627231765737503161387707657516091600535553": {
-   "bet_at": 1797783795,
-   "condition": "0x01278f49749a2f95097b3e67358089d1d8000000000000000000000000000000",
-   "entry": 0.73,
-   "held": 33332.9999,
+  "582112576456317326369670442062313271575208025248442056088179742924414648320": {
+   "bet_at": 1797806061,
+   "condition": "0x014976cb7d6655775f6c422efc720d3fcf000000000000000000000000000000",
+   "entry": 0.4,
+   "held": 2224.71,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-no-tb-2026-12-20",
-   "market": "Saints vs. Buccaneers",
-   "opened": 1797786442,
-   "outcome": "Buccaneers",
-   "proceeds": 0.0,
-   "shares": 13.698630136986301,
-   "starts": "2026-12-20T18:00:00Z",
-   "tier": "OTHER",
-   "token": "522208814192975350463603543388603627231765737503161387707657516091600535553",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "638245754848030083886003274667706795487700571508072604001821545178427555841": {
-   "bet_at": 1797785580,
-   "condition": "0x01693bfacb9a62ce7219edc8d19b977506000000000000000000000000000000",
-   "entry": 0.5,
-   "held": 2942.22,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
-   "market": "Bengals vs. Panthers: O/U 56.5",
-   "opened": 1797786442,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 20.0,
-   "starts": "2026-12-20T18:00:00Z",
-   "tier": "OTHER",
-   "token": "638245754848030083886003274667706795487700571508072604001821545178427555841",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "663197070441633505847219418420255173813646809893826111679050307830198304768": {
-   "bet_at": 1797797021,
-   "condition": "0x01775b32872affb5ca002ffe2b9156b3e4000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 8176.9899,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
-   "market": "Rockets vs. Raptors: O/U 223.5",
-   "opened": 1797798873,
+   "link": "https://polymarket.com/event/nba-sac-mia-2026-12-20",
+   "market": "Kings vs. Heat: O/U 233.5",
+   "opened": 1797810677,
    "outcome": "Over",
    "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2026-12-20T20:30:00Z",
+   "shares": 25.0,
+   "starts": "2026-12-20T23:00:00Z",
    "tier": "OTHER",
-   "token": "663197070441633505847219418420255173813646809893826111679050307830198304768",
+   "token": "582112576456317326369670442062313271575208025248442056088179742924414648320",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "680935128138880541549621550097884334514234116661835270665771639327149785089": {
-   "bet_at": 1797785856,
-   "condition": "0x01816547a7b5dac85b5d76478b5a391073000000000000000000000000000000",
-   "entry": 0.49,
-   "held": 20747.33,
-   "invested": 12.423751761256021,
-   "link": "https://polymarket.com/event/nfl-ind-ten-2026-12-20",
-   "market": "Colts vs. Titans: O/U 46.5",
-   "opened": 1797786441,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 24.44774953406616,
-   "starts": "2026-12-20T18:00:00Z",
-   "tier": "OTHER",
-   "token": "680935128138880541549621550097884334514234116661835270665771639327149785089",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "702796789130973427318383319129176658954332367007259724201055073274630766592": {
-   "bet_at": 1797798594,
-   "condition": "0x018dc4d5bab21448299f25523c39849f3f000000000000000000000000000000",
-   "entry": 0.76,
-   "held": 101270.84,
+  "591444422665704362153754203816651517749685688576240734434194077730776023040": {
+   "bet_at": 1797809909,
+   "condition": "0x014ebee4e7462413b2c196fed05e88749e000000000000000000000000000000",
+   "entry": 0.42,
+   "held": 3279.27,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
-   "market": "Rockets vs. Raptors",
-   "opened": 1797798873,
-   "outcome": "Rockets",
+   "link": "https://polymarket.com/event/nba-okc-atl-2026-12-20",
+   "market": "Thunder vs. Hawks: O/U 232.5",
+   "opened": 1797810672,
+   "outcome": "Over",
    "proceeds": 0.0,
-   "shares": 13.157894736842104,
-   "starts": "2026-12-20T20:30:00Z",
+   "shares": 23.80952380952381,
+   "starts": "2026-12-21T00:00:00Z",
    "tier": "OTHER",
-   "token": "702796789130973427318383319129176658954332367007259724201055073274630766592",
+   "token": "591444422665704362153754203816651517749685688576240734434194077730776023040",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "779086415524923664319024867466329876732344482648294133826882117539905667073": {
-   "bet_at": 1797785681,
-   "condition": "0x01b8f2813e6b075fd3656aaa88fa043356000000000000000000000000000000",
-   "entry": 0.44,
-   "held": 168518.81,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
-   "market": "Bengals vs. Panthers: O/U 54.5",
-   "opened": 1797786441,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 22.727272727272727,
-   "starts": "2026-12-20T18:00:00Z",
-   "tier": "OTHER",
-   "token": "779086415524923664319024867466329876732344482648294133826882117539905667073",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "862642496181110791211589954040907309499067761811155059131052581933132283905": {
-   "bet_at": 1797796544,
-   "condition": "0x01e83d0486dbec678916ea8b1a74517570000000000000000000000000000000",
-   "entry": 0.49,
-   "held": 72605.02,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-was-bkn-2026-12-20",
-   "market": "Wizards vs. Nets: O/U 219.5",
-   "opened": 1797798874,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 20.408163265306122,
-   "starts": "2026-12-20T20:00:00Z",
-   "tier": "OTHER",
-   "token": "862642496181110791211589954040907309499067761811155059131052581933132283905",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "900847879095194294362100873866992590332044347818722343031180932709944918017": {
-   "bet_at": 1797783756,
-   "condition": "0x01fddca0f0928c123768b07d2ccff0e69d000000000000000000000000000000",
+  "599871706278748682330247760353754055031230799408154560323230062837158117377": {
+   "bet_at": 1797807786,
+   "condition": "0x015383ee39bc00710b5e1a1ee089d2dd48000000000000000000000000000000",
    "entry": 0.58,
-   "held": 49999.9999,
+   "held": 5636.5,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-bal-pit-2026-12-20",
-   "market": "Ravens vs. Steelers",
-   "opened": 1797786442,
-   "outcome": "Steelers",
+   "link": "https://polymarket.com/event/nhl-lak-buf-2026-12-20",
+   "market": "Los Angeles Kings vs. Buffalo Sabres",
+   "opened": 1797810674,
+   "outcome": "Buffalo Sabres",
    "proceeds": 0.0,
    "shares": 17.24137931034483,
-   "starts": "2026-12-20T18:00:00Z",
+   "starts": "2026-12-20T23:00:00Z",
    "tier": "OTHER",
-   "token": "900847879095194294362100873866992590332044347818722343031180932709944918017",
+   "token": "599871706278748682330247760353754055031230799408154560323230062837158117377",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
     }
    }
   },
-  "900918332718122970099712827936012489218588917054725252239166989971010617344": {
-   "bet_at": 1797786861,
-   "condition": "0x01fde6d635b8cea722ae53ca5ae8ca0f09000000000000000000000000000000",
-   "entry": 0.49,
-   "held": 5603.2456,
+  "630563512638273899041174742623515478839792559436745710050600545535010013184": {
+   "bet_at": 1797807728,
+   "condition": "0x0164e2e49842d08f100146af11245c58aa000000000000000000000000000000",
+   "entry": 0.2,
+   "held": 5627.0,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-jax-hou-2026-12-20",
-   "market": "Jaguars vs. Texans: O/U 38.5",
-   "opened": 1797798876,
+   "link": "https://polymarket.com/event/nba-sac-mia-2026-12-20",
+   "market": "Kings vs. Heat: 1H O/U 119.5",
+   "opened": 1797810672,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 50.0,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "630563512638273899041174742623515478839792559436745710050600545535010013184",
+   "traders": {
+    "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc": {
+     "name": "Po1yamory"
+    }
+   }
+  },
+  "702815044939021343938026796841948225965122849028100195040492031757307084800": {
+   "bet_at": 1797809484,
+   "condition": "0x018dc77adff52b786e7f9db24f48f68112000000000000000000000000000000",
+   "entry": 0.49,
+   "held": 44549.3155,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-okc-atl-2026-12-20",
+   "market": "Thunder vs. Hawks: O/U 229.5",
+   "opened": 1797810673,
    "outcome": "Over",
    "proceeds": 0.0,
    "shares": 20.408163265306122,
-   "starts": "2026-12-20T18:00:00Z",
+   "starts": "2026-12-21T00:00:00Z",
    "tier": "OTHER",
-   "token": "900918332718122970099712827936012489218588917054725252239166989971010617344",
+   "token": "702815044939021343938026796841948225965122849028100195040492031757307084800",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "705133915475172278081247873141252959263873524241014830957731334684179169280": {
+   "bet_at": 1797806546,
+   "condition": "0x018f1776903a3467069891c338a4c17456000000000000000000000000000000",
+   "entry": 0.26,
+   "held": 46045.5899,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sac-mia-2026-12-20",
+   "market": "Kings vs. Heat: O/U 238.5",
+   "opened": 1797810676,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 38.46153846153846,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "705133915475172278081247873141252959263873524241014830957731334684179169280",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "715769958191002530182543186127165092540201748416411968378211720866216017920": {
+   "bet_at": 1797809018,
+   "condition": "0x01951c875061dff075e74f896c2b76d204000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 46575.3399,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
+   "market": "Spurs vs. Pelicans: O/U 225.5",
+   "opened": 1797810673,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 20.0,
+   "starts": "2026-12-21T00:00:00Z",
+   "tier": "OTHER",
+   "token": "715769958191002530182543186127165092540201748416411968378211720866216017920",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "738388047115951971133539380977701315014451880244757890190030612386222702592": {
+   "bet_at": 1797806618,
+   "condition": "0x01a1e9aedc0c7e2a3eb036d4cf11d95ea4000000000000000000000000000000",
+   "entry": 0.43,
+   "held": 19632.8,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-uta-cle-2026-12-20",
+   "market": "Jazz vs. Cavaliers: O/U 240.5",
+   "opened": 1797810676,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 23.25581395348837,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "738388047115951971133539380977701315014451880244757890190030612386222702592",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "785081004519595191627578998821534796848292524900800415155414343105745256448": {
+   "bet_at": 1797806777,
+   "condition": "0x01bc5710e853314abf6a221eb47186b0f4000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 101692.269,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-uta-cle-2026-12-20",
+   "market": "Jazz vs. Cavaliers: O/U 241.5",
+   "opened": 1797810675,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 26.31578947368421,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "785081004519595191627578998821534796848292524900800415155414343105745256448",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "798430293834980765021739458431998944066565899809599769292328268429382385664": {
+   "bet_at": 1797806498,
+   "condition": "0x01c3e541916080959b3d120c91fced151e000000000000000000000000000000",
+   "entry": 0.32,
+   "held": 12524.4,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sac-mia-2026-12-20",
+   "market": "Kings vs. Heat: O/U 236.5",
+   "opened": 1797810676,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 31.25,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "798430293834980765021739458431998944066565899809599769292328268429382385664",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "804097198264168328869344314099652567703831165694495401655565943839823757312": {
+   "bet_at": 1797807552,
+   "condition": "0x01c71a56bc4b05e7129af9bda44868e00c000000000000000000000000000000",
+   "entry": 0.29,
+   "held": 245180.7495,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-uta-cle-2026-12-20",
+   "market": "Jazz vs. Cavaliers",
+   "opened": 1797810674,
+   "outcome": "Jazz",
+   "proceeds": 0.0,
+   "shares": 34.48275862068966,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "804097198264168328869344314099652567703831165694495401655565943839823757312",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "855485283790390759615231897337862454274404711904365034966396048955569864704": {
+   "bet_at": 1797810123,
+   "condition": "0x01e43000c3bb719f3f5b8c471fdffcb52e000000000000000000000000000000",
+   "entry": 0.46,
+   "held": 495216.74689999997,
+   "invested": 20.0,
+   "link": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
+   "market": "Anaheim Ducks vs. Edmonton Oilers",
+   "opened": 1797810671,
+   "outcome": "Anaheim Ducks",
+   "proceeds": 0.0,
+   "shares": 43.47826086956522,
+   "starts": "2026-12-21T00:00:00Z",
+   "tier": "STRONG",
+   "token": "855485283790390759615231897337862454274404711904365034966396048955569864704",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    },
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "872196920904795042286672467199071730658626459725815080758542920852139147264": {
+   "bet_at": 1797809475,
+   "condition": "0x01eda55dd61836891dfbb3d4bcabbdc120000000000000000000000000000000",
+   "entry": 0.46,
+   "held": 82426.49,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-okc-atl-2026-12-20",
+   "market": "Thunder vs. Hawks: O/U 230.5",
+   "opened": 1797810673,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 21.73913043478261,
+   "starts": "2026-12-21T00:00:00Z",
+   "tier": "OTHER",
+   "token": "872196920904795042286672467199071730658626459725815080758542920852139147264",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "880963327106294055578116313519226156161982055391632197717767596711031603200": {
+   "bet_at": 1797807005,
+   "condition": "0x01f29b89ea115909940bc97ef0175c6487000000000000000000000000000000",
+   "entry": 0.47,
+   "held": 37296.8299,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-uta-cle-2026-12-20",
+   "market": "Jazz vs. Cavaliers: O/U 238.5",
+   "opened": 1797810675,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 21.27659574468085,
+   "starts": "2026-12-20T23:00:00Z",
+   "tier": "OTHER",
+   "token": "880963327106294055578116313519226156161982055391632197717767596711031603200",
    "traders": {
     "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
      "name": "Robloxlegend2008"
