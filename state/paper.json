@@ -1291,9 +1291,89 @@
      "name": "Robloxlegend2008"
     }
    }
+  },
+  {
+   "bet_at": 1797815535,
+   "closed_at": 1797886714,
+   "condition": "0x014201073755ed1a2b9f7f3c2b5cae1bab000000000000000000000000000000",
+   "entry": 0.64,
+   "held": 91000.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-det-min-2026-12-21",
+   "market": "Lions vs. Vikings",
+   "opened": 1797821497,
+   "outcome": "Vikings",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-21T01:20:00Z",
+   "tier": "OTHER",
+   "token": "568931851152137236948576901026446456643638812051782661406398126604926582785",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797810123,
+   "closed_at": 1797886714,
+   "condition": "0x01e43000c3bb719f3f5b8c471fdffcb52e000000000000000000000000000000",
+   "entry": 0.46,
+   "held": 495216.74689999997,
+   "invested": 20.0,
+   "link": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
+   "market": "Anaheim Ducks vs. Edmonton Oilers",
+   "opened": 1797810671,
+   "outcome": "Anaheim Ducks",
+   "proceeds": 0.0,
+   "profit": -20.0,
+   "shares": 0.0,
+   "starts": "2026-12-21T00:00:00Z",
+   "tier": "STRONG",
+   "token": "855485283790390759615231897337862454274404711904365034966396048955569864704",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    },
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1797819821,
+   "closed_at": 1797886714,
+   "condition": "0x01ff2e778ba55f6e8fd45e6a92aafe9dd9000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 97356.4299,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
+   "market": "Pacers vs. Clippers: O/U 226.5",
+   "opened": 1797821497,
+   "outcome": "Over",
+   "proceeds": 20.0,
+   "profit": 10.0,
+   "shares": 0.0,
+   "starts": "2026-12-21T03:00:00Z",
+   "tier": "OTHER",
+   "token": "903179553373799107318457472634177277919107553623318493655500398462693801984",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "-20.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
+   "market": "Anaheim Ducks vs. Edmonton Oilers",
+   "outcome": "Anaheim Ducks",
+   "times": "Game started Sun Dec 20, 7:00 PM ET \u00b7 They bet Sun Dec 20, 6:42 PM ET"
+  },
   {
    "detail": "2 units ($20) at 46\u00a2 (they paid 46\u00a2) \u00b7 2 traders agree, 3x their usual size, track record -41% \u00b7 0x4924\u20263782, Robloxlegend2008",
    "kind": "STRONG",
@@ -1432,69 +1512,24 @@
   }
  ],
  "positions": {
-  "568931851152137236948576901026446456643638812051782661406398126604926582785": {
-   "bet_at": 1797815535,
-   "condition": "0x014201073755ed1a2b9f7f3c2b5cae1bab000000000000000000000000000000",
-   "entry": 0.64,
-   "held": 91000.0,
+  "538848633022629312042541484298478885106138107385627143943573584069380800513": {
+   "bet_at": 1797884171,
+   "condition": "0x0130fa3ea393916489d5fd05f07b1a1670000000000000000000000000000000",
+   "entry": 0.45,
+   "held": 7402.8708,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-det-min-2026-12-21",
-   "market": "Lions vs. Vikings",
-   "opened": 1797821497,
-   "outcome": "Vikings",
+   "link": "https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets",
+   "market": "Chelsea FC vs. Aston Villa FC: O/U 3.5",
+   "opened": 1797886721,
+   "outcome": "Under",
    "proceeds": 0.0,
-   "shares": 15.625,
-   "starts": "2026-12-21T01:20:00Z",
+   "shares": 22.22222222222222,
+   "starts": "2026-12-21T20:00:00Z",
    "tier": "OTHER",
-   "token": "568931851152137236948576901026446456643638812051782661406398126604926582785",
+   "token": "538848633022629312042541484298478885106138107385627143943573584069380800513",
    "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "855485283790390759615231897337862454274404711904365034966396048955569864704": {
-   "bet_at": 1797810123,
-   "condition": "0x01e43000c3bb719f3f5b8c471fdffcb52e000000000000000000000000000000",
-   "entry": 0.46,
-   "held": 495216.74689999997,
-   "invested": 20.0,
-   "link": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
-   "market": "Anaheim Ducks vs. Edmonton Oilers",
-   "opened": 1797810671,
-   "outcome": "Anaheim Ducks",
-   "proceeds": 0.0,
-   "shares": 43.47826086956522,
-   "starts": "2026-12-21T00:00:00Z",
-   "tier": "STRONG",
-   "token": "855485283790390759615231897337862454274404711904365034966396048955569864704",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    },
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "903179553373799107318457472634177277919107553623318493655500398462693801984": {
-   "bet_at": 1797819821,
-   "condition": "0x01ff2e778ba55f6e8fd45e6a92aafe9dd9000000000000000000000000000000",
-   "entry": 0.5,
-   "held": 97356.4299,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
-   "market": "Pacers vs. Clippers: O/U 226.5",
-   "opened": 1797821497,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 20.0,
-   "starts": "2026-12-21T03:00:00Z",
-   "tier": "OTHER",
-   "token": "903179553373799107318457472634177277919107553623318493655500398462693801984",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
     }
    }
   }
