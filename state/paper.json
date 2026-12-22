@@ -1639,6 +1639,29 @@
      "name": "Robloxlegend2008"
     }
    }
+  },
+  {
+   "bet_at": 1797956001,
+   "closed_at": 1797983355,
+   "condition": "0x015a7abae0778e800bebe787224dae4d1d000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 184695.0786,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/val-bbl1-ef-2026-12-22",
+   "market": "Valorant: BBL Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
+   "opened": 1797966222,
+   "outcome": "Eternal Fire",
+   "proceeds": 19.607843137254903,
+   "profit": 9.61,
+   "shares": 0.0,
+   "starts": "2026-12-22T15:00:00Z",
+   "tier": "OTHER",
+   "token": "612176135656845600137626758047315502145641934971239125835351251954014617601",
+   "traders": {
+    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
+     "name": "fantasy7788"
+    }
+   }
   }
  ],
  "log": [
@@ -1804,24 +1827,66 @@
   }
  ],
  "positions": {
-  "612176135656845600137626758047315502145641934971239125835351251954014617601": {
-   "bet_at": 1797956001,
-   "condition": "0x015a7abae0778e800bebe787224dae4d1d000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 184695.0786,
+  "625727847831168029317807482503747919621197630321136773568976621220785029121": {
+   "bet_at": 1797983332,
+   "condition": "0x0162263fd17d4507f1803b07c45bf840ba000000000000000000000000000000",
+   "entry": 0.61,
+   "held": 43999.9999,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/val-bbl1-ef-2026-12-22",
-   "market": "Valorant: BBL Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
-   "opened": 1797966222,
-   "outcome": "Eternal Fire",
+   "link": "https://polymarket.com/event/nhl-tor-det-2026-12-22",
+   "market": "Toronto Maple Leafs vs. Detroit Red Wings",
+   "opened": 1797983364,
+   "outcome": "Detroit Red Wings",
    "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2026-12-22T15:00:00Z",
+   "shares": 16.39344262295082,
+   "starts": "2026-12-23T00:00:00Z",
    "tier": "OTHER",
-   "token": "612176135656845600137626758047315502145641934971239125835351251954014617601",
+   "token": "625727847831168029317807482503747919621197630321136773568976621220785029121",
    "traders": {
-    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
-     "name": "fantasy7788"
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "661746479927287421579454552019773159770036824473473851802537707148203261953": {
+   "bet_at": 1797983240,
+   "condition": "0x0176890522aaea18c1db1465a0e6c47de1000000000000000000000000000000",
+   "entry": 0.69,
+   "held": 71999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-stl-tb-2026-12-22",
+   "market": "St. Louis Blues vs. Tampa Bay Lightning",
+   "opened": 1797983365,
+   "outcome": "Tampa Bay Lightning",
+   "proceeds": 0.0,
+   "shares": 14.492753623188406,
+   "starts": "2026-12-23T00:00:00Z",
+   "tier": "OTHER",
+   "token": "661746479927287421579454552019773159770036824473473851802537707148203261953",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "672061393911508492384418364414428279009443591377680532154373852291231907840": {
+   "bet_at": 1797978800,
+   "condition": "0x017c5f8e8f324d3918605e48da5bec6ee6000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 47905.1699,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-tor-was-2026-12-22",
+   "market": "Raptors vs. Wizards",
+   "opened": 1797983364,
+   "outcome": "Raptors",
+   "proceeds": 0.0,
+   "shares": 18.867924528301884,
+   "starts": "2026-12-23T00:00:00Z",
+   "tier": "OTHER",
+   "token": "672061393911508492384418364414428279009443591377680532154373852291231907840",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   }
