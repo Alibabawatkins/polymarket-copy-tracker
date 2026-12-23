@@ -1,5 +1,5 @@
 {
- "cash": 961.6776052070169,
+ "cash": 951.6776052070169,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -1850,6 +1850,14 @@
  ],
  "log": [
   {
+   "detail": "1 unit ($10) at 52\u00a2 (they paid 52\u00a2) \u00b7 5x their usual size \u00b7 0x4924\u20263782",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/nba-det-atl-2026-12-23",
+   "market": "Spread: Hawks (-2.5)",
+   "outcome": "Hawks",
+   "times": "Game starts Wed Dec 23, 7:00 PM ET \u00b7 They bet Wed Dec 23, 6:40 PM ET"
+  },
+  {
    "detail": "+9.61",
    "kind": "WON",
    "link": "https://polymarket.com/event/nba-mil-sas-2026-12-21",
@@ -2010,7 +2018,29 @@
    "times": "Game started Fri Dec 18, 7:00 PM ET \u00b7 They bet Fri Dec 18, 6:46 PM ET"
   }
  ],
- "positions": {},
+ "positions": {
+  "648724892641923375590857545748586162915286375452132601127223331461464588288": {
+   "bet_at": 1798069230,
+   "condition": "0x016f2a4f9e712fcfd54853b94944f48022000000000000000000000000000000",
+   "entry": 0.52,
+   "held": 437494.34,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-det-atl-2026-12-23",
+   "market": "Spread: Hawks (-2.5)",
+   "opened": 1798069335,
+   "outcome": "Hawks",
+   "proceeds": 0.0,
+   "shares": 19.23076923076923,
+   "starts": "2026-12-24T00:00:00Z",
+   "tier": "GOOD",
+   "token": "648724892641923375590857545748586162915286375452132601127223331461464588288",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  }
+ },
  "report_day": "2026-12-22",
  "since": 1797628600,
  "start": 1000
