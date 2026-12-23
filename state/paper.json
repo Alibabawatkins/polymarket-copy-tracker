@@ -1662,6 +1662,29 @@
      "name": "fantasy7788"
     }
    }
+  },
+  {
+   "bet_at": 1797978800,
+   "closed_at": 1797997352,
+   "condition": "0x017c5f8e8f324d3918605e48da5bec6ee6000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 47905.1699,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-tor-was-2026-12-22",
+   "market": "Raptors vs. Wizards",
+   "opened": 1797983364,
+   "outcome": "Raptors",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-23T00:00:00Z",
+   "tier": "OTHER",
+   "token": "672061393911508492384418364414428279009443591377680532154373852291231907840",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
@@ -1848,6 +1871,27 @@
     }
    }
   },
+  "640294815538244452813825047179680541182791525401789559502650552102569377793": {
+   "bet_at": 1797997348,
+   "condition": "0x016a64deae33c1ad85470bd7b20614dc44000000000000000000000000000000",
+   "entry": 0.42,
+   "held": 95238.0952,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-gsw-2026-12-22",
+   "market": "Mavericks vs. Warriors",
+   "opened": 1797997357,
+   "outcome": "Warriors",
+   "proceeds": 0.0,
+   "shares": 23.80952380952381,
+   "starts": "2026-12-23T03:30:00Z",
+   "tier": "OTHER",
+   "token": "640294815538244452813825047179680541182791525401789559502650552102569377793",
+   "traders": {
+    "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": {
+     "name": "fantasy7788"
+    }
+   }
+  },
   "661746479927287421579454552019773159770036824473473851802537707148203261953": {
    "bet_at": 1797983240,
    "condition": "0x0176890522aaea18c1db1465a0e6c47de1000000000000000000000000000000",
@@ -1869,29 +1913,92 @@
     }
    }
   },
-  "672061393911508492384418364414428279009443591377680532154373852291231907840": {
-   "bet_at": 1797978800,
-   "condition": "0x017c5f8e8f324d3918605e48da5bec6ee6000000000000000000000000000000",
-   "entry": 0.53,
-   "held": 47905.1699,
+  "673431713817420796531622681972143483710509314782902989198877790954844061697": {
+   "bet_at": 1797986822,
+   "condition": "0x017d261a8cb24a2c935c6174278bf0f5cd000000000000000000000000000000",
+   "entry": 0.52,
+   "held": 33814.85,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-tor-was-2026-12-22",
-   "market": "Raptors vs. Wizards",
-   "opened": 1797983364,
-   "outcome": "Raptors",
+   "link": "https://polymarket.com/event/nhl-wpg-nsh-2026-12-22",
+   "market": "Winnipeg Jets vs. Nashville Predators",
+   "opened": 1797997359,
+   "outcome": "Nashville Predators",
+   "proceeds": 0.0,
+   "shares": 19.23076923076923,
+   "starts": "2026-12-23T01:00:00Z",
+   "tier": "OTHER",
+   "token": "673431713817420796531622681972143483710509314782902989198877790954844061697",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "688909634228667821986953152354157555830373326899576862945658676472295981056": {
+   "bet_at": 1797996502,
+   "condition": "0x0185e8b6868661141f97f3223fac1cfbaf000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 100863.2132,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-gsw-2026-12-22",
+   "market": "Mavericks vs. Warriors: O/U 222.5",
+   "opened": 1797997358,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 20.0,
+   "starts": "2026-12-23T03:30:00Z",
+   "tier": "OTHER",
+   "token": "688909634228667821986953152354157555830373326899576862945658676472295981056",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "689200235906695668074228771881957858296982076147870195805804292105847177216": {
+   "bet_at": 1797994709,
+   "condition": "0x018612d18a7217040322ac4a86385cfc53000000000000000000000000000000",
+   "entry": 0.48,
+   "held": 62438.786,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-gsw-2026-12-22",
+   "market": "Mavericks vs. Warriors: O/U 223.5",
+   "opened": 1797997359,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "shares": 20.833333333333336,
+   "starts": "2026-12-23T03:30:00Z",
+   "tier": "OTHER",
+   "token": "689200235906695668074228771881957858296982076147870195805804292105847177216",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  "872880818714703969677401329516757085410028057858425746094606977060569088000": {
+   "bet_at": 1797993449,
+   "condition": "0x01ee087504146a70496046f77b8eeb65b6000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 110000.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-sj-sea-2026-12-22",
+   "market": "San Jose Sharks vs. Seattle Kraken",
+   "opened": 1797997359,
+   "outcome": "San Jose Sharks",
    "proceeds": 0.0,
    "shares": 18.867924528301884,
-   "starts": "2026-12-23T00:00:00Z",
+   "starts": "2026-12-23T02:40:00Z",
    "tier": "OTHER",
-   "token": "672061393911508492384418364414428279009443591377680532154373852291231907840",
+   "token": "872880818714703969677401329516757085410028057858425746094606977060569088000",
    "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
     }
    }
   }
  },
- "report_day": "2026-12-21",
+ "report_day": "2026-12-22",
  "since": 1797628600,
  "start": 1000
 }
