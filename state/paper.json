@@ -1,5 +1,5 @@
 {
- "cash": 960.9083744377862,
+ "cash": 991.2114047408164,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -1869,9 +1869,158 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798079788,
+   "closed_at": 1798137368,
+   "condition": "0x0100c979d27932f746414e195cf367a029000000000000000000000000000000",
+   "entry": 0.32,
+   "held": 78014.4418,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
+   "market": "Mavericks vs. Kings: O/U 228.5",
+   "opened": 1798083859,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-24T03:00:00Z",
+   "tier": "OTHER",
+   "token": "453703383917957679246980969426683359085482596378056146714362872008873607168",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1798081192,
+   "closed_at": 1798137368,
+   "condition": "0x0106315973d74e132f2cf6bc39151f62b7000000000000000000000000000000",
+   "entry": 0.55,
+   "held": 165679.4471,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-den-lal-2026-12-23",
+   "market": "Nuggets vs. Lakers",
+   "opened": 1798083859,
+   "outcome": "Lakers",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-24T03:00:00Z",
+   "tier": "OTHER",
+   "token": "463254528177667681812569766294902041904660195277304851947336026540728123393",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1798076970,
+   "closed_at": 1798137368,
+   "condition": "0x015079b1a557d9a80ab164945b12e2079b000000000000000000000000000000",
+   "entry": 0.33,
+   "held": 237242.72600000002,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
+   "market": "Mavericks vs. Kings: O/U 227.5",
+   "opened": 1798083855,
+   "outcome": "Over",
+   "proceeds": 30.3030303030303,
+   "profit": 20.3,
+   "shares": 0.0,
+   "starts": "2026-12-24T03:00:00Z",
+   "tier": "GOOD",
+   "token": "594500514396726488426069153919600994029748324923883466728357240334165475328",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    },
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1798081899,
+   "closed_at": 1798137368,
+   "condition": "0x01656e8c7e0fccc4e4267041ff7f94909f000000000000000000000000000000",
+   "entry": 0.27,
+   "held": 2475.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-ind-phx-2026-12-23",
+   "market": "Pacers vs. Suns: O/U 216.5",
+   "opened": 1798083856,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-24T02:00:00Z",
+   "tier": "OTHER",
+   "token": "631527381892412012362780711313086262874734669624471673579618617540732780544",
+   "traders": {
+    "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc": {
+     "name": "Po1yamory"
+    }
+   }
+  },
+  {
+   "bet_at": 1798076247,
+   "closed_at": 1798137369,
+   "condition": "0x01c1e4d7068e5a6440b14a4208468f3848000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 9421.01,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
+   "market": "Mavericks vs. Kings: O/U 226.5",
+   "opened": 1798083860,
+   "outcome": "Over",
+   "proceeds": 26.31578947368421,
+   "profit": 16.32,
+   "shares": 0.0,
+   "starts": "2026-12-24T03:00:00Z",
+   "tier": "OTHER",
+   "token": "794893727331530665430650787016168218338260203406532761919258365905348853760",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1798075884,
+   "closed_at": 1798137369,
+   "condition": "0x01e95701442ea0343fee297b74bc284f6c000000000000000000000000000000",
+   "entry": 0.28,
+   "held": 42443.2299,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
+   "market": "Mavericks vs. Kings: O/U 229.5",
+   "opened": 1798083860,
+   "outcome": "Over",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-24T03:00:00Z",
+   "tier": "OTHER",
+   "token": "864588700749163957301400236500536667840029709993165974285363537970666143744",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "+20.30",
+   "kind": "WON",
+   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
+   "market": "Mavericks vs. Kings: O/U 227.5",
+   "outcome": "Over",
+   "times": "Game started Wed Dec 23, 10:00 PM ET \u00b7 They bet Wed Dec 23, 8:49 PM ET"
+  },
   {
    "detail": "+9.23",
    "kind": "WON",
@@ -2057,137 +2206,7 @@
    "times": "Game started Fri Dec 18, 7:00 PM ET \u00b7 They bet Fri Dec 18, 6:46 PM ET"
   }
  ],
- "positions": {
-  "453703383917957679246980969426683359085482596378056146714362872008873607168": {
-   "bet_at": 1798079788,
-   "condition": "0x0100c979d27932f746414e195cf367a029000000000000000000000000000000",
-   "entry": 0.32,
-   "held": 78014.4418,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
-   "market": "Mavericks vs. Kings: O/U 228.5",
-   "opened": 1798083859,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 31.25,
-   "starts": "2026-12-24T03:00:00Z",
-   "tier": "OTHER",
-   "token": "453703383917957679246980969426683359085482596378056146714362872008873607168",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "463254528177667681812569766294902041904660195277304851947336026540728123393": {
-   "bet_at": 1798081192,
-   "condition": "0x0106315973d74e132f2cf6bc39151f62b7000000000000000000000000000000",
-   "entry": 0.55,
-   "held": 165679.4471,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-den-lal-2026-12-23",
-   "market": "Nuggets vs. Lakers",
-   "opened": 1798083859,
-   "outcome": "Lakers",
-   "proceeds": 0.0,
-   "shares": 18.18181818181818,
-   "starts": "2026-12-24T03:00:00Z",
-   "tier": "OTHER",
-   "token": "463254528177667681812569766294902041904660195277304851947336026540728123393",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "594500514396726488426069153919600994029748324923883466728357240334165475328": {
-   "bet_at": 1798076970,
-   "condition": "0x015079b1a557d9a80ab164945b12e2079b000000000000000000000000000000",
-   "entry": 0.33,
-   "held": 237242.72600000002,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
-   "market": "Mavericks vs. Kings: O/U 227.5",
-   "opened": 1798083855,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 30.3030303030303,
-   "starts": "2026-12-24T03:00:00Z",
-   "tier": "GOOD",
-   "token": "594500514396726488426069153919600994029748324923883466728357240334165475328",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    },
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "631527381892412012362780711313086262874734669624471673579618617540732780544": {
-   "bet_at": 1798081899,
-   "condition": "0x01656e8c7e0fccc4e4267041ff7f94909f000000000000000000000000000000",
-   "entry": 0.27,
-   "held": 2475.0,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-ind-phx-2026-12-23",
-   "market": "Pacers vs. Suns: O/U 216.5",
-   "opened": 1798083856,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 37.03703703703704,
-   "starts": "2026-12-24T02:00:00Z",
-   "tier": "OTHER",
-   "token": "631527381892412012362780711313086262874734669624471673579618617540732780544",
-   "traders": {
-    "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc": {
-     "name": "Po1yamory"
-    }
-   }
-  },
-  "794893727331530665430650787016168218338260203406532761919258365905348853760": {
-   "bet_at": 1798076247,
-   "condition": "0x01c1e4d7068e5a6440b14a4208468f3848000000000000000000000000000000",
-   "entry": 0.38,
-   "held": 9421.01,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
-   "market": "Mavericks vs. Kings: O/U 226.5",
-   "opened": 1798083860,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 26.31578947368421,
-   "starts": "2026-12-24T03:00:00Z",
-   "tier": "OTHER",
-   "token": "794893727331530665430650787016168218338260203406532761919258365905348853760",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "864588700749163957301400236500536667840029709993165974285363537970666143744": {
-   "bet_at": 1798075884,
-   "condition": "0x01e95701442ea0343fee297b74bc284f6c000000000000000000000000000000",
-   "entry": 0.28,
-   "held": 42443.2299,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-dal-sac-2026-12-23",
-   "market": "Mavericks vs. Kings: O/U 229.5",
-   "opened": 1798083860,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 35.71428571428571,
-   "starts": "2026-12-24T03:00:00Z",
-   "tier": "OTHER",
-   "token": "864588700749163957301400236500536667840029709993165974285363537970666143744",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  }
- },
+ "positions": {},
  "report_day": "2026-12-23",
  "since": 1797628600,
  "start": 1000
