@@ -2206,8 +2206,30 @@
    "times": "Game started Fri Dec 18, 7:00 PM ET \u00b7 They bet Fri Dec 18, 6:46 PM ET"
   }
  ],
- "positions": {},
- "report_day": "2026-12-23",
+ "positions": {
+  "796125868146972653446365549849804964094469168369934490793194553164685115392": {
+   "bet_at": 1798155358,
+   "condition": "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000",
+   "entry": 0.64,
+   "held": 10000.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-hou-phi-2026-12-25",
+   "market": "Texans vs. Eagles",
+   "opened": 1798168445,
+   "outcome": "Texans",
+   "proceeds": 0.0,
+   "shares": 15.625,
+   "starts": "2026-12-25T01:15:00Z",
+   "tier": "OTHER",
+   "token": "796125868146972653446365549849804964094469168369934490793194553164685115392",
+   "traders": {
+    "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": {
+     "name": "CoffeeDespiser"
+    }
+   }
+  }
+ },
+ "report_day": "2026-12-24",
  "since": 1797628600,
  "start": 1000
 }
