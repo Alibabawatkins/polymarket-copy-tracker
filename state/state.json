@@ -1,25 +1,28 @@
 {
  "leaderboard": {
   "cap": 100000000,
-  "fetched": 1797628601,
+  "fetched": 1798240356,
   "wallets": {
-   "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e": "fantasy7788",
-   "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375": "0x1a5c\u2026a375",
+   "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697": "0x0524\u2026a697",
+   "0x0f6f76ced62a911bccef92f50faaff143854d977": "totoro3miyazaki",
+   "0x1f4ce554d7343db49c35e450df2643ca10bfacc4": "0x1f4c\u2026acc4",
+   "0x217d1e586fc68b4543753caf4cb84008a47f1851": "0x217d\u20261851",
    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": "skk1ch",
+   "0x3798bde457978af9aaf95a52de99853fafef9fb1": "0x3798\u20269fb1",
    "0x492442eab586f242b53bda933fd5de859c8a3782": "0x4924\u20263782",
-   "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc": "Po1yamory",
-   "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c": "timetowander",
+   "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24": "0x4a74\u20260e24",
+   "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": "Sassy-Bucket",
    "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5": "0x5bf6\u202626a5",
+   "0x61d77b3ccfae96843d8463501267a6d038955e00": "0x61d7\u20265e00",
    "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": "CoffeeDespiser",
-   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": "Robloxlegend2008",
+   "0x797ad2392ba98534582866b38338f17019710ca0": "0x797a\u20260ca0",
    "0x976dcfd80d80e2e8359af7d01cc9250867af8b63": "0x976d\u20268b63",
    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": "xtxpleasecallme",
-   "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08": "pleaseletmealone",
    "0xcc39a528488e411b39dee53befcecc7a94768a77": "0xcc39\u20268a77",
    "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2": "0xda4e\u202601e2",
-   "0xe40ecff63ec661d218a86c048186ac83389a9770": "lllllllIlll",
    "0xe802a40f09cffad705ae0a2a870a7316eab74ab8": "0xe802\u20264ab8",
-   "0xeaab5847277e54bac3b3c63d4306f08208fdb786": "0xeaab\u2026b786"
+   "0xeaab5847277e54bac3b3c63d4306f08208fdb786": "0xeaab\u2026b786",
+   "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355": "0xfc4a\u20262355"
   }
  },
  "wallets": {
@@ -27,16 +30,28 @@
    "last_ts": 1798075192,
    "name": "fantasy7788"
   },
+  "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697": {
+   "last_ts": 1798240327,
+   "name": "0x0524\u2026a697"
+  },
   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98": {
    "last_ts": 1797627870,
    "name": "keeptheblueflagflyinghigh"
+  },
+  "0x0f6f76ced62a911bccef92f50faaff143854d977": {
+   "last_ts": 1797897077,
+   "name": "totoro3miyazaki"
   },
   "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375": {
    "last_ts": 1797169849,
    "name": "0x1a5c\u2026a375"
   },
+  "0x1f4ce554d7343db49c35e450df2643ca10bfacc4": {
+   "last_ts": 1798239904,
+   "name": "0x1f4c\u2026acc4"
+  },
   "0x217d1e586fc68b4543753caf4cb84008a47f1851": {
-   "last_ts": 1797625915,
+   "last_ts": 1798240051,
    "name": "0x217d\u20261851"
   },
   "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563": {
@@ -47,9 +62,21 @@
    "last_ts": 1798147698,
    "name": "skk1ch"
   },
+  "0x3798bde457978af9aaf95a52de99853fafef9fb1": {
+   "last_ts": 1798240129,
+   "name": "0x3798\u20269fb1"
+  },
   "0x492442eab586f242b53bda933fd5de859c8a3782": {
-   "last_ts": 1798080505,
+   "last_ts": 1798235327,
    "name": "0x4924\u20263782"
+  },
+  "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24": {
+   "last_ts": 1798239515,
+   "name": "0x4a74\u20260e24"
+  },
+  "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+   "last_ts": 1797996154,
+   "name": "Sassy-Bucket"
   },
   "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc": {
    "last_ts": 1798088854,
@@ -60,27 +87,35 @@
    "name": "timetowander"
   },
   "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5": {
-   "last_ts": 1798223498,
+   "last_ts": 1798240204,
    "name": "0x5bf6\u202626a5"
   },
+  "0x61d77b3ccfae96843d8463501267a6d038955e00": {
+   "last_ts": 1798240349,
+   "name": "0x61d7\u20265e00"
+  },
   "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": {
-   "last_ts": 1798222237,
+   "last_ts": 1798240085,
    "name": "CoffeeDespiser"
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
    "last_ts": 1798223759,
    "name": "Robloxlegend2008"
   },
+  "0x797ad2392ba98534582866b38338f17019710ca0": {
+   "last_ts": 1798240250,
+   "name": "0x797a\u20260ca0"
+  },
   "0x821dab0565ebf5b327f51db06223fdcfe01acf16": {
    "last_ts": 1797627903,
    "name": "Flaznorp"
   },
   "0x976dcfd80d80e2e8359af7d01cc9250867af8b63": {
-   "last_ts": 1798223594,
+   "last_ts": 1798240207,
    "name": "0x976d\u20268b63"
   },
   "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
-   "last_ts": 1798223716,
+   "last_ts": 1798240261,
    "name": "xtxpleasecallme"
   },
   "0xcb8deb73fbdd20b366d51c91e6e2c80365368d08": {
@@ -88,11 +123,11 @@
    "name": "pleaseletmealone"
   },
   "0xcc39a528488e411b39dee53befcecc7a94768a77": {
-   "last_ts": 1798223618,
+   "last_ts": 1798240351,
    "name": "0xcc39\u20268a77"
   },
   "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2": {
-   "last_ts": 1798223816,
+   "last_ts": 1798240204,
    "name": "0xda4e\u202601e2"
   },
   "0xe40ecff63ec661d218a86c048186ac83389a9770": {
@@ -100,12 +135,16 @@
    "name": "lllllllIlll"
   },
   "0xe802a40f09cffad705ae0a2a870a7316eab74ab8": {
-   "last_ts": 1798223810,
+   "last_ts": 1798240261,
    "name": "0xe802\u20264ab8"
   },
   "0xeaab5847277e54bac3b3c63d4306f08208fdb786": {
    "last_ts": 1797550189,
    "name": "0xeaab\u2026b786"
+  },
+  "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355": {
+   "last_ts": 1798240342,
+   "name": "0xfc4a\u20262355"
   }
  }
 }
