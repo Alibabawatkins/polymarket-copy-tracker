@@ -2033,6 +2033,52 @@
      "name": "CoffeeDespiser"
     }
    }
+  },
+  {
+   "bet_at": 1798223759,
+   "closed_at": 1798254268,
+   "condition": "0x0186080780e092f5c47099afa45bdb3e8f000000000000000000000000000000",
+   "entry": 0.52,
+   "held": 101353.7469,
+   "invested": 19.859867897826362,
+   "link": "https://polymarket.com/event/nba-phi-lal-2026-12-25",
+   "market": "76ers vs. Lakers",
+   "opened": 1798223824,
+   "outcome": "Lakers",
+   "proceeds": 0.0,
+   "profit": -19.86,
+   "shares": 0.0,
+   "starts": "2026-12-25T22:00:00Z",
+   "tier": "OTHER",
+   "token": "689125771526328627548649469755673275120847475404479303350498300548872142849",
+   "traders": {
+    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+     "name": "Robloxlegend2008"
+    }
+   }
+  },
+  {
+   "bet_at": 1798235327,
+   "closed_at": 1798254268,
+   "condition": "0x01f2194123822b25e37cd28f83e5b7dbd7000000000000000000000000000000",
+   "entry": 0.33,
+   "held": 14280.3599,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-phi-lal-2026-12-25",
+   "market": "76ers vs. Lakers: O/U 219.5",
+   "opened": 1798240361,
+   "outcome": "Under",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-25T22:00:00Z",
+   "tier": "OTHER",
+   "token": "880064138054316967697842179251091734304278298603829098796697236748636258305",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
@@ -2234,14 +2280,14 @@
    "bet_at": 1798240085,
    "condition": "0x0122ba176475679d229c02e45ea4b1aa37000000000000000000000000000000",
    "entry": 0.23,
-   "held": 6981.6627,
-   "invested": 10.0,
+   "held": 9999.9999,
+   "invested": 14.323235495177961,
    "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
    "market": "Bengals vs. Colts",
    "opened": 1798240362,
    "outcome": "Colts",
    "proceeds": 0.0,
-   "shares": 43.47826086956522,
+   "shares": 63.12933130219232,
    "starts": "2026-12-26T21:30:00Z",
    "tier": "OTHER",
    "token": "513670004264534521037849983185288770696741959904769504292191275076378689537",
@@ -2250,51 +2296,9 @@
      "name": "CoffeeDespiser"
     }
    }
-  },
-  "689125771526328627548649469755673275120847475404479303350498300548872142849": {
-   "bet_at": 1798223759,
-   "condition": "0x0186080780e092f5c47099afa45bdb3e8f000000000000000000000000000000",
-   "entry": 0.52,
-   "held": 101353.7469,
-   "invested": 19.859867897826362,
-   "link": "https://polymarket.com/event/nba-phi-lal-2026-12-25",
-   "market": "76ers vs. Lakers",
-   "opened": 1798223824,
-   "outcome": "Lakers",
-   "proceeds": 0.0,
-   "shares": 36.52878308660495,
-   "starts": "2026-12-25T22:00:00Z",
-   "tier": "OTHER",
-   "token": "689125771526328627548649469755673275120847475404479303350498300548872142849",
-   "traders": {
-    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-     "name": "Robloxlegend2008"
-    }
-   }
-  },
-  "880064138054316967697842179251091734304278298603829098796697236748636258305": {
-   "bet_at": 1798235327,
-   "condition": "0x01f2194123822b25e37cd28f83e5b7dbd7000000000000000000000000000000",
-   "entry": 0.33,
-   "held": 14280.3599,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-phi-lal-2026-12-25",
-   "market": "76ers vs. Lakers: O/U 219.5",
-   "opened": 1798240361,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 30.3030303030303,
-   "starts": "2026-12-25T22:00:00Z",
-   "tier": "OTHER",
-   "token": "880064138054316967697842179251091734304278298603829098796697236748636258305",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
   }
  },
- "report_day": "2026-12-24",
+ "report_day": "2026-12-25",
  "since": 1797628600,
  "start": 1000
 }
