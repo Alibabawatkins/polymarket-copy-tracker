@@ -1,5 +1,5 @@
 {
- "cash": 971.2114047408164,
+ "cash": 961.2114047408164,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -2105,9 +2105,63 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798316218,
+   "closed_at": 1798332115,
+   "condition": "0x01b7cb0f29628b635cb0209aa3d83fe8ed000000000000000000000000000000",
+   "entry": 0.52,
+   "held": 34116.2199,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-cha-atl-2026-12-26",
+   "market": "Spread: Hawks (-5.5)",
+   "opened": 1798319110,
+   "outcome": "Hawks",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-26T20:30:00Z",
+   "tier": "OTHER",
+   "token": "777047324703652020554654869580707966989606529834799228993946308193869103104",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798319080,
+   "closed_at": 1798332115,
+   "condition": "0x01f688f55508136c1cffac77fd6a182e71000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 295210.7725,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets",
+   "market": "Spread: Manchester City FC (-1.5)",
+   "opened": 1798319110,
+   "outcome": "Manchester City FC",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-26T20:00:00Z",
+   "tier": "OTHER",
+   "token": "887902478163712913435534467769009932665455829399997196311477393622212542464",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "1 unit ($10) at 38\u00a2 (they paid 70\u00a2) \u00b7 4x their usual size \u00b7 0x4924\u20263782",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/nhl-wpg-min-2026-12-26",
+   "market": "Winnipeg Jets vs. Minnesota Wild",
+   "outcome": "Minnesota Wild",
+   "times": "Game started Sat Dec 26, 7:00 PM ET \u00b7 They bet Sat Dec 26, 6:44 PM ET"
+  },
   {
    "detail": "-20.00",
    "kind": "LOST",
@@ -2339,45 +2393,24 @@
     }
    }
   },
-  "777047324703652020554654869580707966989606529834799228993946308193869103104": {
-   "bet_at": 1798316218,
-   "condition": "0x01b7cb0f29628b635cb0209aa3d83fe8ed000000000000000000000000000000",
-   "entry": 0.52,
-   "held": 34116.2199,
+  "852432471642223774116414621114086669522540407404395000501781194215950123009": {
+   "bet_at": 1798328659,
+   "condition": "0x01e275adab2a094c3f7729c7e400613ff3000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 266709.5163,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-cha-atl-2026-12-26",
-   "market": "Spread: Hawks (-5.5)",
-   "opened": 1798319110,
-   "outcome": "Hawks",
+   "link": "https://polymarket.com/event/nhl-wpg-min-2026-12-26",
+   "market": "Winnipeg Jets vs. Minnesota Wild",
+   "opened": 1798332121,
+   "outcome": "Minnesota Wild",
    "proceeds": 0.0,
-   "shares": 19.23076923076923,
-   "starts": "2026-12-26T20:30:00Z",
-   "tier": "OTHER",
-   "token": "777047324703652020554654869580707966989606529834799228993946308193869103104",
+   "shares": 26.31578947368421,
+   "starts": "2026-12-27T00:00:00Z",
+   "tier": "GOOD",
+   "token": "852432471642223774116414621114086669522540407404395000501781194215950123009",
    "traders": {
     "0x492442eab586f242b53bda933fd5de859c8a3782": {
      "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "887902478163712913435534467769009932665455829399997196311477393622212542464": {
-   "bet_at": 1798319080,
-   "condition": "0x01f688f55508136c1cffac77fd6a182e71000000000000000000000000000000",
-   "entry": 0.38,
-   "held": 295210.7725,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets",
-   "market": "Spread: Manchester City FC (-1.5)",
-   "opened": 1798319110,
-   "outcome": "Manchester City FC",
-   "proceeds": 0.0,
-   "shares": 26.31578947368421,
-   "starts": "2026-12-26T20:00:00Z",
-   "tier": "OTHER",
-   "token": "887902478163712913435534467769009932665455829399997196311477393622212542464",
-   "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
     }
    }
   }
