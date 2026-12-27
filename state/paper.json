@@ -2151,9 +2151,63 @@
      "name": "skk1ch"
     }
    }
+  },
+  {
+   "bet_at": 1798240085,
+   "closed_at": 1798394201,
+   "condition": "0x0122ba176475679d229c02e45ea4b1aa37000000000000000000000000000000",
+   "entry": 0.23,
+   "held": 9999.9999,
+   "invested": 14.323235495177961,
+   "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
+   "market": "Bengals vs. Colts",
+   "opened": 1798240362,
+   "outcome": "Colts",
+   "proceeds": 0.0,
+   "profit": -14.32,
+   "shares": 0.0,
+   "starts": "2026-12-26T21:30:00Z",
+   "tier": "OTHER",
+   "token": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+   "traders": {
+    "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": {
+     "name": "CoffeeDespiser"
+    }
+   }
+  },
+  {
+   "bet_at": 1798328659,
+   "closed_at": 1798394201,
+   "condition": "0x01e275adab2a094c3f7729c7e400613ff3000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 266709.5163,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-wpg-min-2026-12-26",
+   "market": "Winnipeg Jets vs. Minnesota Wild",
+   "opened": 1798332121,
+   "outcome": "Minnesota Wild",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-27T00:00:00Z",
+   "tier": "GOOD",
+   "token": "852432471642223774116414621114086669522540407404395000501781194215950123009",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "-10.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/nhl-wpg-min-2026-12-26",
+   "market": "Winnipeg Jets vs. Minnesota Wild",
+   "outcome": "Minnesota Wild",
+   "times": "Game started Sat Dec 26, 7:00 PM ET \u00b7 They bet Sat Dec 26, 6:44 PM ET"
+  },
   {
    "detail": "1 unit ($10) at 38\u00a2 (they paid 70\u00a2) \u00b7 4x their usual size \u00b7 0x4924\u20263782",
    "kind": "GOOD",
@@ -2372,45 +2426,66 @@
   }
  ],
  "positions": {
-  "513670004264534521037849983185288770696741959904769504292191275076378689537": {
-   "bet_at": 1798240085,
-   "condition": "0x0122ba176475679d229c02e45ea4b1aa37000000000000000000000000000000",
-   "entry": 0.23,
-   "held": 9999.9999,
-   "invested": 14.323235495177961,
-   "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
-   "market": "Bengals vs. Colts",
-   "opened": 1798240362,
-   "outcome": "Colts",
+  "466958783350648992403265729128907995416889606336051519812230878740025966593": {
+   "bet_at": 1798391567,
+   "condition": "0x01084a0fe9c89df60d9a66987d23dfedac000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 599999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-tb-atl-2026-12-27",
+   "market": "Spread: Buccaneers (-3.5)",
+   "opened": 1798394213,
+   "outcome": "Falcons",
    "proceeds": 0.0,
-   "shares": 63.12933130219232,
-   "starts": "2026-12-26T21:30:00Z",
+   "shares": 18.867924528301884,
+   "starts": "2026-12-27T18:00:00Z",
    "tier": "OTHER",
-   "token": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+   "token": "466958783350648992403265729128907995416889606336051519812230878740025966593",
    "traders": {
-    "0x629c2844d5c0e36774a67fe10dcd43ca31a76c01": {
-     "name": "CoffeeDespiser"
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
     }
    }
   },
-  "852432471642223774116414621114086669522540407404395000501781194215950123009": {
-   "bet_at": 1798328659,
-   "condition": "0x01e275adab2a094c3f7729c7e400613ff3000000000000000000000000000000",
-   "entry": 0.38,
-   "held": 266709.5163,
+  "526041164281682255391311027019876050091104891253965362807650932738995781632": {
+   "bet_at": 1798391911,
+   "condition": "0x0129ba8f387ebd23a7d67d24577587c07a000000000000000000000000000000",
+   "entry": 0.44,
+   "held": 499999.9999,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nhl-wpg-min-2026-12-26",
-   "market": "Winnipeg Jets vs. Minnesota Wild",
-   "opened": 1798332121,
-   "outcome": "Minnesota Wild",
+   "link": "https://polymarket.com/event/nfl-ne-nyj-2026-12-27",
+   "market": "Patriots vs. Jets",
+   "opened": 1798394212,
+   "outcome": "Patriots",
    "proceeds": 0.0,
-   "shares": 26.31578947368421,
-   "starts": "2026-12-27T00:00:00Z",
-   "tier": "GOOD",
-   "token": "852432471642223774116414621114086669522540407404395000501781194215950123009",
+   "shares": 22.727272727272727,
+   "starts": "2026-12-27T18:00:00Z",
+   "tier": "OTHER",
+   "token": "526041164281682255391311027019876050091104891253965362807650932738995781632",
    "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  "591559668549909905950724620076135862345860335024819247036052772370918670337": {
+   "bet_at": 1798394107,
+   "condition": "0x014ecf979c5ff83f9acc044be1e956f56a000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 528663.7211,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-ari-no-2026-12-27",
+   "market": "Spread: Saints (-7.5)",
+   "opened": 1798394212,
+   "outcome": "Cardinals",
+   "proceeds": 0.0,
+   "shares": 20.0,
+   "starts": "2026-12-27T18:00:00Z",
+   "tier": "OTHER",
+   "token": "591559668549909905950724620076135862345860335024819247036052772370918670337",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
     }
    }
   }
