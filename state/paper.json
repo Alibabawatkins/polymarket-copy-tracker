@@ -2335,6 +2335,121 @@
      "name": "Sassy-Bucket"
     }
    }
+  },
+  {
+   "bet_at": 1798422452,
+   "closed_at": 1798496134,
+   "condition": "0x0112235fc45149c5bdf1d5d85470fb01f8000000000000000000000000000000",
+   "entry": 0.47,
+   "held": 40071.41,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
+   "market": "Spread: 76ers (-12.5)",
+   "opened": 1798423341,
+   "outcome": "76ers",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-28T02:00:00Z",
+   "tier": "OTHER",
+   "token": "484360238740997537395829756227418402541084617342683604441224277989519261696",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798422739,
+   "closed_at": 1798496134,
+   "condition": "0x011ca5b94abac5e522c0030c4a1a359e73000000000000000000000000000000",
+   "entry": 0.46,
+   "held": 269548.0199,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
+   "market": "Spread: 76ers (-10.5)",
+   "opened": 1798423342,
+   "outcome": "Clippers",
+   "proceeds": 21.73913043478261,
+   "profit": 11.74,
+   "shares": 0.0,
+   "starts": "2026-12-28T02:00:00Z",
+   "tier": "OTHER",
+   "token": "502928350004358565986698220682133597471105039514331330804527792461732380673",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798422682,
+   "closed_at": 1798496135,
+   "condition": "0x0181134652c1e6e467556515ac7d676eb3000000000000000000000000000000",
+   "entry": 0.4,
+   "held": 58329.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
+   "market": "Spread: 76ers (-8.5)",
+   "opened": 1798423342,
+   "outcome": "Clippers",
+   "proceeds": 25.0,
+   "profit": 15.0,
+   "shares": 0.0,
+   "starts": "2026-12-28T02:00:00Z",
+   "tier": "OTHER",
+   "token": "680369149031908229321861015698754423287278442721821908094225886802740248577",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798422727,
+   "closed_at": 1798496135,
+   "condition": "0x018f358010c5d660f214664c64fd988c8c000000000000000000000000000000",
+   "entry": 0.43,
+   "held": 371973.55,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
+   "market": "Spread: 76ers (-9.5)",
+   "opened": 1798423342,
+   "outcome": "Clippers",
+   "proceeds": 23.25581395348837,
+   "profit": 13.26,
+   "shares": 0.0,
+   "starts": "2026-12-28T02:00:00Z",
+   "tier": "OTHER",
+   "token": "705341224042510902090362496058433188812880932374240582914734402339317219329",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798420906,
+   "closed_at": 1798496135,
+   "condition": "0x0193f137a2c3c84eec6903a0a3fe84d87a000000000000000000000000000000",
+   "entry": 0.32,
+   "held": 269225.0199,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nfl-jax-dal-2026-12-28",
+   "market": "Jaguars vs. Cowboys: O/U 54.5",
+   "opened": 1798423343,
+   "outcome": "Under",
+   "proceeds": 31.25,
+   "profit": 21.25,
+   "shares": 0.0,
+   "starts": "2026-12-28T01:20:00Z",
+   "tier": "OTHER",
+   "token": "713704187913463584475251094988307540388143696637253333468098851687419084801",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
   }
  ],
  "log": [
@@ -2564,105 +2679,42 @@
   }
  ],
  "positions": {
-  "484360238740997537395829756227418402541084617342683604441224277989519261696": {
-   "bet_at": 1798422452,
-   "condition": "0x0112235fc45149c5bdf1d5d85470fb01f8000000000000000000000000000000",
-   "entry": 0.47,
-   "held": 40071.41,
+  "758978272885882319524135127021062970964435611324028252923374897268579631105": {
+   "bet_at": 1798491072,
+   "condition": "0x01ad9104c7bf66d6faa64ab0cc5571b303000000000000000000000000000000",
+   "entry": 0.57,
+   "held": 9999.9999,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
-   "market": "Spread: 76ers (-12.5)",
-   "opened": 1798423341,
-   "outcome": "76ers",
-   "proceeds": 0.0,
-   "shares": 21.27659574468085,
-   "starts": "2026-12-28T02:00:00Z",
-   "tier": "OTHER",
-   "token": "484360238740997537395829756227418402541084617342683604441224277989519261696",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "502928350004358565986698220682133597471105039514331330804527792461732380673": {
-   "bet_at": 1798422739,
-   "condition": "0x011ca5b94abac5e522c0030c4a1a359e73000000000000000000000000000000",
-   "entry": 0.46,
-   "held": 269548.0199,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
-   "market": "Spread: 76ers (-10.5)",
-   "opened": 1798423342,
-   "outcome": "Clippers",
-   "proceeds": 0.0,
-   "shares": 21.73913043478261,
-   "starts": "2026-12-28T02:00:00Z",
-   "tier": "OTHER",
-   "token": "502928350004358565986698220682133597471105039514331330804527792461732380673",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "680369149031908229321861015698754423287278442721821908094225886802740248577": {
-   "bet_at": 1798422682,
-   "condition": "0x0181134652c1e6e467556515ac7d676eb3000000000000000000000000000000",
-   "entry": 0.4,
-   "held": 58329.0,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
-   "market": "Spread: 76ers (-8.5)",
-   "opened": 1798423342,
-   "outcome": "Clippers",
-   "proceeds": 0.0,
-   "shares": 25.0,
-   "starts": "2026-12-28T02:00:00Z",
-   "tier": "OTHER",
-   "token": "680369149031908229321861015698754423287278442721821908094225886802740248577",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "705341224042510902090362496058433188812880932374240582914734402339317219329": {
-   "bet_at": 1798422727,
-   "condition": "0x018f358010c5d660f214664c64fd988c8c000000000000000000000000000000",
-   "entry": 0.43,
-   "held": 371973.55,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-phi-lac-2026-12-27",
-   "market": "Spread: 76ers (-9.5)",
-   "opened": 1798423342,
-   "outcome": "Clippers",
-   "proceeds": 0.0,
-   "shares": 23.25581395348837,
-   "starts": "2026-12-28T02:00:00Z",
-   "tier": "OTHER",
-   "token": "705341224042510902090362496058433188812880932374240582914734402339317219329",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "713704187913463584475251094988307540388143696637253333468098851687419084801": {
-   "bet_at": 1798420906,
-   "condition": "0x0193f137a2c3c84eec6903a0a3fe84d87a000000000000000000000000000000",
-   "entry": 0.32,
-   "held": 269225.0199,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nfl-jax-dal-2026-12-28",
-   "market": "Jaguars vs. Cowboys: O/U 54.5",
-   "opened": 1798423343,
+   "link": "https://polymarket.com/event/por-por-nac-2026-12-28-more-markets",
+   "market": "FC Porto vs. CD Nacional: FC Porto O/U 3.5",
+   "opened": 1798496143,
    "outcome": "Under",
    "proceeds": 0.0,
-   "shares": 31.25,
-   "starts": "2026-12-28T01:20:00Z",
+   "shares": 17.54385964912281,
+   "starts": "2026-12-28T20:45:00Z",
    "tier": "OTHER",
-   "token": "713704187913463584475251094988307540388143696637253333468098851687419084801",
+   "token": "758978272885882319524135127021062970964435611324028252923374897268579631105",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  "881135780964191773162391901822255554413190182783417654799581928243408666624": {
+   "bet_at": 1798494343,
+   "condition": "0x01f2b486955bc36580f9920c29c54f9082000000000000000000000000000000",
+   "entry": 0.24,
+   "held": 608944.3399,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-duke-arz-2026-12-28",
+   "market": "Duke vs. Arizona",
+   "opened": 1798496144,
+   "outcome": "Duke",
+   "proceeds": 0.0,
+   "shares": 41.66666666666667,
+   "starts": "2026-12-28T22:00:00Z",
+   "tier": "OTHER",
+   "token": "881135780964191773162391901822255554413190182783417654799581928243408666624",
    "traders": {
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
      "name": "Sassy-Bucket"
