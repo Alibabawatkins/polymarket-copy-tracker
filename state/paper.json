@@ -1,5 +1,5 @@
 {
- "cash": 931.2114047408164,
+ "cash": 962.5839537604243,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -2496,9 +2496,125 @@
      "name": "Sassy-Bucket"
     }
    }
+  },
+  {
+   "bet_at": 1798573762,
+   "closed_at": 1798594298,
+   "condition": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000000",
+   "entry": 0.23,
+   "held": 118609.5899,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
+   "market": "Will Tottenham Hotspur FC win on 2026-12-29?",
+   "opened": 1798576277,
+   "outcome": "Yes",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-29T19:30:00Z",
+   "tier": "OTHER",
+   "token": "1065837461615838619062571336532349901378433266517198050883962525074363252736",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1798576102,
+   "closed_at": 1798594298,
+   "condition": "0x01093bffd510e9757920cd3b6c7463ebd6000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 256928.7251,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets",
+   "market": "Everton FC vs. Manchester City FC: O/U 2.5",
+   "opened": 1798576276,
+   "outcome": "Under",
+   "proceeds": 19.607843137254903,
+   "profit": 9.61,
+   "shares": 0.0,
+   "starts": "2026-12-29T20:15:00Z",
+   "tier": "GOOD",
+   "token": "468628572425607911603414248834388290374727642400421332836589762119469105153",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1798570710,
+   "closed_at": 1798594298,
+   "condition": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
+   "entry": 0.85,
+   "held": 571705.5428,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
+   "market": "East Carolina vs. South Carolina",
+   "opened": 1798576277,
+   "outcome": "South Carolina",
+   "proceeds": 11.764705882352942,
+   "profit": 1.76,
+   "shares": 0.0,
+   "starts": "2026-12-29T19:00:00Z",
+   "tier": "GOOD",
+   "token": "597916988216631923814128975193568050829970829990000209678527896257801748481",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798570827,
+   "closed_at": 1798594298,
+   "condition": "0x018aed1692c9a8ad694d50d1c48c939411000000000000000000000000000000",
+   "entry": 0.38,
+   "held": 479849.51,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
+   "market": "Spread: South Carolina (-14.5)",
+   "opened": 1798576277,
+   "outcome": "South Carolina",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-29T19:00:00Z",
+   "tier": "GOOD",
+   "token": "697774065984251708514290210457366163685641149579344443888434997211776942080",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "+9.61",
+   "kind": "WON",
+   "link": "https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets",
+   "market": "Everton FC vs. Manchester City FC: O/U 2.5",
+   "outcome": "Under",
+   "times": "Game started Tue Dec 29, 3:15 PM ET \u00b7 They bet Tue Dec 29, 3:28 PM ET"
+  },
+  {
+   "detail": "+1.76",
+   "kind": "WON",
+   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
+   "market": "East Carolina vs. South Carolina",
+   "outcome": "South Carolina",
+   "times": "Game started Tue Dec 29, 2:00 PM ET \u00b7 They bet Tue Dec 29, 1:58 PM ET"
+  },
+  {
+   "detail": "-10.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
+   "market": "Spread: South Carolina (-14.5)",
+   "outcome": "South Carolina",
+   "times": "Game started Tue Dec 29, 2:00 PM ET \u00b7 They bet Tue Dec 29, 2:00 PM ET"
+  },
   {
    "detail": "1 unit ($10) at 51\u00a2 (they paid 50\u00a2) \u00b7 6x their usual size \u00b7 skk1ch",
    "kind": "GOOD",
@@ -2749,92 +2865,71 @@
   }
  ],
  "positions": {
-  "1065837461615838619062571336532349901378433266517198050883962525074363252736": {
-   "bet_at": 1798573762,
-   "condition": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000000",
-   "entry": 0.23,
-   "held": 118609.5899,
+  "485738952255061329313420252447320993716475895152598229889471409133507837953": {
+   "bet_at": 1798591221,
+   "condition": "0x0112eb2317e46f0847d4e4c0a221f96b5e000000000000000000000000000000",
+   "entry": 0.45,
+   "held": 47462.5255,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
-   "market": "Will Tottenham Hotspur FC win on 2026-12-29?",
-   "opened": 1798576277,
-   "outcome": "Yes",
+   "link": "https://polymarket.com/event/nba-mil-okc-2026-12-29",
+   "market": "Spread: Thunder (-11.5)",
+   "opened": 1798594306,
+   "outcome": "Bucks",
    "proceeds": 0.0,
-   "shares": 43.47826086956522,
-   "starts": "2026-12-29T19:30:00Z",
+   "shares": 22.22222222222222,
+   "starts": "2026-12-30T01:00:00Z",
    "tier": "OTHER",
-   "token": "1065837461615838619062571336532349901378433266517198050883962525074363252736",
+   "token": "485738952255061329313420252447320993716475895152598229889471409133507837953",
    "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   },
-  "468628572425607911603414248834388290374727642400421332836589762119469105153": {
-   "bet_at": 1798576102,
-   "condition": "0x01093bffd510e9757920cd3b6c7463ebd6000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 256928.7251,
+  "537574144919724856463778678842439755979265018114596496447694819961002262529": {
+   "bet_at": 1798591233,
+   "condition": "0x013041953f7442b94642b377efd738fc22000000000000000000000000000000",
+   "entry": 0.48,
+   "held": 268280.8199,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets",
-   "market": "Everton FC vs. Manchester City FC: O/U 2.5",
-   "opened": 1798576276,
-   "outcome": "Under",
+   "link": "https://polymarket.com/event/nba-mil-okc-2026-12-29",
+   "market": "Spread: Thunder (-12.5)",
+   "opened": 1798594306,
+   "outcome": "Bucks",
    "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2026-12-29T20:15:00Z",
-   "tier": "GOOD",
-   "token": "468628572425607911603414248834388290374727642400421332836589762119469105153",
+   "shares": 20.833333333333336,
+   "starts": "2026-12-30T01:00:00Z",
+   "tier": "OTHER",
+   "token": "537574144919724856463778678842439755979265018114596496447694819961002262529",
    "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   },
-  "597916988216631923814128975193568050829970829990000209678527896257801748481": {
-   "bet_at": 1798570710,
-   "condition": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
-   "entry": 0.85,
-   "held": 571705.5428,
+  "564331830397700228631419008609277648460940154147161400184881620196733747200": {
+   "bet_at": 1798587766,
+   "condition": "0x013f6686f6a1471e51317fef46af2e918c000000000000000000000000000000",
+   "entry": 0.3,
+   "held": 712273.0364,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
-   "market": "East Carolina vs. South Carolina",
-   "opened": 1798576277,
-   "outcome": "South Carolina",
+   "link": "https://polymarket.com/event/nba-orl-cha-2026-12-29",
+   "market": "Magic vs. Hornets",
+   "opened": 1798594306,
+   "outcome": "Magic",
    "proceeds": 0.0,
-   "shares": 11.764705882352942,
-   "starts": "2026-12-29T19:00:00Z",
-   "tier": "GOOD",
-   "token": "597916988216631923814128975193568050829970829990000209678527896257801748481",
+   "shares": 33.333333333333336,
+   "starts": "2026-12-30T00:00:00Z",
+   "tier": "OTHER",
+   "token": "564331830397700228631419008609277648460940154147161400184881620196733747200",
    "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "697774065984251708514290210457366163685641149579344443888434997211776942080": {
-   "bet_at": 1798570827,
-   "condition": "0x018aed1692c9a8ad694d50d1c48c939411000000000000000000000000000000",
-   "entry": 0.38,
-   "held": 479849.51,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/cfb-ecar-sc-2026-12-29",
-   "market": "Spread: South Carolina (-14.5)",
-   "opened": 1798576277,
-   "outcome": "South Carolina",
-   "proceeds": 0.0,
-   "shares": 26.31578947368421,
-   "starts": "2026-12-29T19:00:00Z",
-   "tier": "GOOD",
-   "token": "697774065984251708514290210457366163685641149579344443888434997211776942080",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   }
  },
- "report_day": "2026-12-28",
+ "report_day": "2026-12-29",
  "since": 1797628600,
  "start": 1000
 }
