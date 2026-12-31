@@ -1,5 +1,5 @@
 {
- "cash": 932.5839537604243,
+ "cash": 963.1808078866902,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -2657,9 +2657,125 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798654567,
+   "closed_at": 1798677130,
+   "condition": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000000",
+   "entry": 0.36,
+   "held": 634395.3174,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
+   "market": "Will Manchester United FC win on 2026-12-30?",
+   "opened": 1798658398,
+   "outcome": "No",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-30T19:30:00Z",
+   "tier": "GOOD",
+   "token": "1102015065735551348579300139346973817710409995842778884700898918575120580609",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798657950,
+   "closed_at": 1798677130,
+   "condition": "0x012d58f22c61ba07a185767de71710404b000000000000000000000000000000",
+   "entry": 0.91,
+   "held": 2065.372,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/sixkings-musetti-djokovi-2026-12-30",
+   "market": "Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic",
+   "opened": 1798658399,
+   "outcome": "Lorenzo Musetti",
+   "proceeds": 10.989010989010989,
+   "profit": 0.99,
+   "shares": 0.0,
+   "starts": "2026-12-30T18:00:00Z",
+   "tier": "GOOD",
+   "token": "532434849157847960580688612288251042231362760405414580570399948494965047296",
+   "traders": {
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
+     "name": "xtxpleasecallme"
+    }
+   }
+  },
+  {
+   "bet_at": 1798658377,
+   "closed_at": 1798677130,
+   "condition": "0x0197e951c1497892cf58ab8ec245ba95c8000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 539982.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets",
+   "market": "Fulham FC vs. Arsenal FC: O/U 2.5",
+   "opened": 1798658397,
+   "outcome": "Over",
+   "proceeds": 19.607843137254903,
+   "profit": 9.61,
+   "shares": 0.0,
+   "starts": "2026-12-30T19:30:00Z",
+   "tier": "GOOD",
+   "token": "720717066374781167013629381363058318478496421604198928861488333271213277184",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1798657867,
+   "closed_at": 1798677130,
+   "condition": "0x01a0951e5df9638c434c4c509f722738f1000000000000000000000000000000",
+   "entry": 0.48,
+   "held": 283015.5866,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/epl-cry-bou-2026-12-30-more-markets",
+   "market": "Crystal Palace FC vs. AFC Bournemouth: O/U 2.5",
+   "opened": 1798658398,
+   "outcome": "Under",
+   "proceeds": 20.833333333333336,
+   "profit": 10.83,
+   "shares": 0.0,
+   "starts": "2026-12-30T19:30:00Z",
+   "tier": "OTHER",
+   "token": "736037557848515440810004538579702946444466021483340887575772528096149766145",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "-10.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
+   "market": "Will Manchester United FC win on 2026-12-30?",
+   "outcome": "No",
+   "times": "Game started Wed Dec 30, 2:30 PM ET \u00b7 They bet Wed Dec 30, 1:16 PM ET"
+  },
+  {
+   "detail": "+0.99",
+   "kind": "WON",
+   "link": "https://polymarket.com/event/sixkings-musetti-djokovi-2026-12-30",
+   "market": "Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic",
+   "outcome": "Lorenzo Musetti",
+   "times": "Game started Wed Dec 30, 1:00 PM ET \u00b7 They bet Wed Dec 30, 2:12 PM ET"
+  },
+  {
+   "detail": "+9.61",
+   "kind": "WON",
+   "link": "https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets",
+   "market": "Fulham FC vs. Arsenal FC: O/U 2.5",
+   "outcome": "Over",
+   "times": "Game started Wed Dec 30, 2:30 PM ET \u00b7 They bet Wed Dec 30, 2:19 PM ET"
+  },
   {
    "detail": "1 unit ($10) at 51\u00a2 (they paid 51\u00a2) \u00b7 6x their usual size \u00b7 skk1ch",
    "kind": "GOOD",
@@ -2958,87 +3074,66 @@
   }
  ],
  "positions": {
-  "1102015065735551348579300139346973817710409995842778884700898918575120580609": {
-   "bet_at": 1798654567,
-   "condition": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000000",
-   "entry": 0.36,
-   "held": 634395.3174,
+  "543922167357898826370182518643039346810357182486947416130879443777271889921": {
+   "bet_at": 1798676577,
+   "condition": "0x0133d95a7c9142eb2f191bba3679b82208000000000000000000000000000000",
+   "entry": 0.37,
+   "held": 24999.9999,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
-   "market": "Will Manchester United FC win on 2026-12-30?",
-   "opened": 1798658398,
-   "outcome": "No",
+   "link": "https://polymarket.com/event/nba-hou-gsw-2026-12-30",
+   "market": "Rockets vs. Warriors",
+   "opened": 1798677137,
+   "outcome": "Warriors",
    "proceeds": 0.0,
-   "shares": 27.77777777777778,
-   "starts": "2026-12-30T19:30:00Z",
-   "tier": "GOOD",
-   "token": "1102015065735551348579300139346973817710409995842778884700898918575120580609",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "532434849157847960580688612288251042231362760405414580570399948494965047296": {
-   "bet_at": 1798657950,
-   "condition": "0x012d58f22c61ba07a185767de71710404b000000000000000000000000000000",
-   "entry": 0.91,
-   "held": 2065.372,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/sixkings-musetti-djokovi-2026-12-30",
-   "market": "Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic",
-   "opened": 1798658399,
-   "outcome": "Lorenzo Musetti",
-   "proceeds": 0.0,
-   "shares": 10.989010989010989,
-   "starts": "2026-12-30T18:00:00Z",
-   "tier": "GOOD",
-   "token": "532434849157847960580688612288251042231362760405414580570399948494965047296",
-   "traders": {
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
-     "name": "xtxpleasecallme"
-    }
-   }
-  },
-  "720717066374781167013629381363058318478496421604198928861488333271213277184": {
-   "bet_at": 1798658377,
-   "condition": "0x0197e951c1497892cf58ab8ec245ba95c8000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 539982.9999,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets",
-   "market": "Fulham FC vs. Arsenal FC: O/U 2.5",
-   "opened": 1798658397,
-   "outcome": "Over",
-   "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2026-12-30T19:30:00Z",
-   "tier": "GOOD",
-   "token": "720717066374781167013629381363058318478496421604198928861488333271213277184",
+   "shares": 27.027027027027028,
+   "starts": "2026-12-31T03:00:00Z",
+   "tier": "OTHER",
+   "token": "543922167357898826370182518643039346810357182486947416130879443777271889921",
    "traders": {
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
      "name": "skk1ch"
     }
    }
   },
-  "736037557848515440810004538579702946444466021483340887575772528096149766145": {
-   "bet_at": 1798657867,
-   "condition": "0x01a0951e5df9638c434c4c509f722738f1000000000000000000000000000000",
-   "entry": 0.48,
-   "held": 283015.5866,
+  "820049247789816820471682673604382365956180030332448510330445975825852399616": {
+   "bet_at": 1798676955,
+   "condition": "0x01d021a5233f60b78046820fff3516931b000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 1271616.3499,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/epl-cry-bou-2026-12-30-more-markets",
-   "market": "Crystal Palace FC vs. AFC Bournemouth: O/U 2.5",
-   "opened": 1798658398,
+   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
+   "market": "Miami (FL) vs. Utah",
+   "opened": 1798677138,
+   "outcome": "Miami (FL)",
+   "proceeds": 0.0,
+   "shares": 19.607843137254903,
+   "starts": "2026-12-31T00:30:00Z",
+   "tier": "OTHER",
+   "token": "820049247789816820471682673604382365956180030332448510330445975825852399616",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  "847168784681492490303047739921339459702263493477956903176315729041181114369": {
+   "bet_at": 1798676872,
+   "condition": "0x01df7b04ab093e5f3a0ece6acbf7cb7740000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 83987.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
+   "market": "Miami (FL) vs. Utah: O/U 61.5",
+   "opened": 1798677138,
    "outcome": "Under",
    "proceeds": 0.0,
-   "shares": 20.833333333333336,
-   "starts": "2026-12-30T19:30:00Z",
+   "shares": 18.867924528301884,
+   "starts": "2026-12-31T00:30:00Z",
    "tier": "OTHER",
-   "token": "736037557848515440810004538579702946444466021483340887575772528096149766145",
+   "token": "847168784681492490303047739921339459702263493477956903176315729041181114369",
    "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
     }
    }
   }
