@@ -1,5 +1,5 @@
 {
- "cash": 963.1808078866902,
+ "cash": 953.1808078866902,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -2749,9 +2749,86 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798676577,
+   "closed_at": 1798746187,
+   "condition": "0x0133d95a7c9142eb2f191bba3679b82208000000000000000000000000000000",
+   "entry": 0.37,
+   "held": 24999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-hou-gsw-2026-12-30",
+   "market": "Rockets vs. Warriors",
+   "opened": 1798677137,
+   "outcome": "Warriors",
+   "proceeds": 27.027027027027028,
+   "profit": 17.03,
+   "shares": 0.0,
+   "starts": "2026-12-31T03:00:00Z",
+   "tier": "OTHER",
+   "token": "543922167357898826370182518643039346810357182486947416130879443777271889921",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1798676955,
+   "closed_at": 1798746187,
+   "condition": "0x01d021a5233f60b78046820fff3516931b000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 1271616.3499,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
+   "market": "Miami (FL) vs. Utah",
+   "opened": 1798677138,
+   "outcome": "Miami (FL)",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-31T00:30:00Z",
+   "tier": "OTHER",
+   "token": "820049247789816820471682673604382365956180030332448510330445975825852399616",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
+  },
+  {
+   "bet_at": 1798676872,
+   "closed_at": 1798746187,
+   "condition": "0x01df7b04ab093e5f3a0ece6acbf7cb7740000000000000000000000000000000",
+   "entry": 0.53,
+   "held": 83987.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
+   "market": "Miami (FL) vs. Utah: O/U 61.5",
+   "opened": 1798677138,
+   "outcome": "Under",
+   "proceeds": 18.867924528301884,
+   "profit": 8.87,
+   "shares": 0.0,
+   "starts": "2026-12-31T00:30:00Z",
+   "tier": "OTHER",
+   "token": "847168784681492490303047739921339459702263493477956903176315729041181114369",
+   "traders": {
+    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
+     "name": "Sassy-Bucket"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "1 unit ($10) at 33\u00a2 (they paid 32\u00a2) \u00b7 track record +26% \u00b7 skk1ch",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spurs vs. Hornets",
+   "outcome": "Hornets",
+   "times": "Game started Thu Dec 31, 1:00 PM ET \u00b7 They bet Thu Dec 31, 1:34 PM ET"
+  },
   {
    "detail": "-10.00",
    "kind": "LOST",
@@ -3074,66 +3151,87 @@
   }
  ],
  "positions": {
-  "543922167357898826370182518643039346810357182486947416130879443777271889921": {
-   "bet_at": 1798676577,
-   "condition": "0x0133d95a7c9142eb2f191bba3679b82208000000000000000000000000000000",
-   "entry": 0.37,
-   "held": 24999.9999,
+  "473347113756691204399564025866341437695478873911424655941709682651770650624": {
+   "bet_at": 1798745853,
+   "condition": "0x010be7ac41efc0844a22aba198be6de6eb000000000000000000000000000000",
+   "entry": 0.47,
+   "held": 74130.37,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-hou-gsw-2026-12-30",
-   "market": "Rockets vs. Warriors",
-   "opened": 1798677137,
-   "outcome": "Warriors",
+   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
+   "market": "Spread: Hawks (-12.5)",
+   "opened": 1798746195,
+   "outcome": "Hawks",
    "proceeds": 0.0,
-   "shares": 27.027027027027028,
-   "starts": "2026-12-31T03:00:00Z",
+   "shares": 21.27659574468085,
+   "starts": "2026-12-31T20:00:00Z",
    "tier": "OTHER",
-   "token": "543922167357898826370182518643039346810357182486947416130879443777271889921",
+   "token": "473347113756691204399564025866341437695478873911424655941709682651770650624",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  "508154435526579689494972262499345728215975785044548667632617131648529465344": {
+   "bet_at": 1798745634,
+   "condition": "0x011f9aef93d9d8fe1704b02dee43075f7d000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 599920.4,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
+   "market": "Spread: Hawks (-11.5)",
+   "opened": 1798746195,
+   "outcome": "Hawks",
+   "proceeds": 0.0,
+   "shares": 20.0,
+   "starts": "2026-12-31T20:00:00Z",
+   "tier": "OTHER",
+   "token": "508154435526579689494972262499345728215975785044548667632617131648529465344",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  "711805341140927561944764806136089679437989350488922264641086866326393192449": {
+   "bet_at": 1798742062,
+   "condition": "0x0192de177e98eb68d216b7250791881323000000000000000000000000000000",
+   "entry": 0.33,
+   "held": 49999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spurs vs. Hornets",
+   "opened": 1798746194,
+   "outcome": "Hornets",
+   "proceeds": 0.0,
+   "shares": 30.3030303030303,
+   "starts": "2026-12-31T18:00:00Z",
+   "tier": "GOOD",
+   "token": "711805341140927561944764806136089679437989350488922264641086866326393192449",
    "traders": {
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
      "name": "skk1ch"
     }
    }
   },
-  "820049247789816820471682673604382365956180030332448510330445975825852399616": {
-   "bet_at": 1798676955,
-   "condition": "0x01d021a5233f60b78046820fff3516931b000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 1271616.3499,
+  "769389985873311223300679911824292805970733086722330688200942112499143016448": {
+   "bet_at": 1798738746,
+   "condition": "0x01b37594adc4ea5f9e27eb23e3fbc4b0e9000000000000000000000000000000",
+   "entry": 0.25,
+   "held": 559773.4499,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
-   "market": "Miami (FL) vs. Utah",
-   "opened": 1798677138,
-   "outcome": "Miami (FL)",
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spread: Spurs (-9.5)",
+   "opened": 1798746196,
+   "outcome": "Spurs",
    "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2026-12-31T00:30:00Z",
+   "shares": 40.0,
+   "starts": "2026-12-31T18:00:00Z",
    "tier": "OTHER",
-   "token": "820049247789816820471682673604382365956180030332448510330445975825852399616",
+   "token": "769389985873311223300679911824292805970733086722330688200942112499143016448",
    "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
-    }
-   }
-  },
-  "847168784681492490303047739921339459702263493477956903176315729041181114369": {
-   "bet_at": 1798676872,
-   "condition": "0x01df7b04ab093e5f3a0ece6acbf7cb7740000000000000000000000000000000",
-   "entry": 0.53,
-   "held": 83987.0,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/cfb-mia-utah-2026-12-30",
-   "market": "Miami (FL) vs. Utah: O/U 61.5",
-   "opened": 1798677138,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 18.867924528301884,
-   "starts": "2026-12-31T00:30:00Z",
-   "tier": "OTHER",
-   "token": "847168784681492490303047739921339459702263493477956903176315729041181114369",
-   "traders": {
-    "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": {
-     "name": "Sassy-Bucket"
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   }
