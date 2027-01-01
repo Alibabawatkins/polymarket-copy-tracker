@@ -2818,9 +2818,109 @@
      "name": "Sassy-Bucket"
     }
    }
+  },
+  {
+   "bet_at": 1798745853,
+   "closed_at": 1798765057,
+   "condition": "0x010be7ac41efc0844a22aba198be6de6eb000000000000000000000000000000",
+   "entry": 0.47,
+   "held": 74130.37,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
+   "market": "Spread: Hawks (-12.5)",
+   "opened": 1798746195,
+   "outcome": "Hawks",
+   "proceeds": 21.27659574468085,
+   "profit": 11.28,
+   "shares": 0.0,
+   "starts": "2026-12-31T20:00:00Z",
+   "tier": "OTHER",
+   "token": "473347113756691204399564025866341437695478873911424655941709682651770650624",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798745634,
+   "closed_at": 1798765057,
+   "condition": "0x011f9aef93d9d8fe1704b02dee43075f7d000000000000000000000000000000",
+   "entry": 0.5,
+   "held": 599920.4,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
+   "market": "Spread: Hawks (-11.5)",
+   "opened": 1798746195,
+   "outcome": "Hawks",
+   "proceeds": 20.0,
+   "profit": 10.0,
+   "shares": 0.0,
+   "starts": "2026-12-31T20:00:00Z",
+   "tier": "OTHER",
+   "token": "508154435526579689494972262499345728215975785044548667632617131648529465344",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798742062,
+   "closed_at": 1798765057,
+   "condition": "0x0192de177e98eb68d216b7250791881323000000000000000000000000000000",
+   "entry": 0.33,
+   "held": 49999.9999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spurs vs. Hornets",
+   "opened": 1798746194,
+   "outcome": "Hornets",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2026-12-31T18:00:00Z",
+   "tier": "GOOD",
+   "token": "711805341140927561944764806136089679437989350488922264641086866326393192449",
+   "traders": {
+    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
+     "name": "skk1ch"
+    }
+   }
+  },
+  {
+   "bet_at": 1798738746,
+   "closed_at": 1798765057,
+   "condition": "0x01b37594adc4ea5f9e27eb23e3fbc4b0e9000000000000000000000000000000",
+   "entry": 0.25,
+   "held": 559773.4499,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spread: Spurs (-9.5)",
+   "opened": 1798746196,
+   "outcome": "Spurs",
+   "proceeds": 40.0,
+   "profit": 30.0,
+   "shares": 0.0,
+   "starts": "2026-12-31T18:00:00Z",
+   "tier": "OTHER",
+   "token": "769389985873311223300679911824292805970733086722330688200942112499143016448",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
+  {
+   "detail": "-10.00",
+   "kind": "LOST",
+   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+   "market": "Spurs vs. Hornets",
+   "outcome": "Hornets",
+   "times": "Game started Thu Dec 31, 1:00 PM ET \u00b7 They bet Thu Dec 31, 1:34 PM ET"
+  },
   {
    "detail": "1 unit ($10) at 33\u00a2 (they paid 32\u00a2) \u00b7 track record +26% \u00b7 skk1ch",
    "kind": "GOOD",
@@ -3151,84 +3251,105 @@
   }
  ],
  "positions": {
-  "473347113756691204399564025866341437695478873911424655941709682651770650624": {
-   "bet_at": 1798745853,
-   "condition": "0x010be7ac41efc0844a22aba198be6de6eb000000000000000000000000000000",
-   "entry": 0.47,
-   "held": 74130.37,
+  "477300327979942138812909364377141808064167407104387559573888082030691876865": {
+   "bet_at": 1798764589,
+   "condition": "0x010e24751f682b5eaf939a2f16166568c5000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 215008.2743,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
-   "market": "Spread: Hawks (-12.5)",
-   "opened": 1798746195,
-   "outcome": "Hawks",
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Spread: Thunder (-2.5)",
+   "opened": 1798765063,
+   "outcome": "Heat",
    "proceeds": 0.0,
-   "shares": 21.27659574468085,
-   "starts": "2026-12-31T20:00:00Z",
+   "shares": 19.607843137254903,
+   "starts": "2027-01-01T01:00:00Z",
    "tier": "OTHER",
-   "token": "473347113756691204399564025866341437695478873911424655941709682651770650624",
+   "token": "477300327979942138812909364377141808064167407104387559573888082030691876865",
    "traders": {
     "0x492442eab586f242b53bda933fd5de859c8a3782": {
      "name": "0x4924\u20263782"
     }
    }
   },
-  "508154435526579689494972262499345728215975785044548667632617131648529465344": {
-   "bet_at": 1798745634,
-   "condition": "0x011f9aef93d9d8fe1704b02dee43075f7d000000000000000000000000000000",
-   "entry": 0.5,
-   "held": 599920.4,
+  "774357842515696466158924094996051729493420100698519089200692676725594652673": {
+   "bet_at": 1798763530,
+   "condition": "0x01b64560b911751b064887fd2fbe97f865000000000000000000000000000000",
+   "entry": 0.55,
+   "held": 312960.6669,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-mil-atl-2026-12-31",
-   "market": "Spread: Hawks (-11.5)",
-   "opened": 1798746195,
-   "outcome": "Hawks",
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Heat vs. Thunder: O/U 226.5",
+   "opened": 1798765065,
+   "outcome": "Under",
    "proceeds": 0.0,
-   "shares": 20.0,
-   "starts": "2026-12-31T20:00:00Z",
+   "shares": 18.18181818181818,
+   "starts": "2027-01-01T01:00:00Z",
    "tier": "OTHER",
-   "token": "508154435526579689494972262499345728215975785044548667632617131648529465344",
+   "token": "774357842515696466158924094996051729493420100698519089200692676725594652673",
    "traders": {
     "0x492442eab586f242b53bda933fd5de859c8a3782": {
      "name": "0x4924\u20263782"
     }
    }
   },
-  "711805341140927561944764806136089679437989350488922264641086866326393192449": {
-   "bet_at": 1798742062,
-   "condition": "0x0192de177e98eb68d216b7250791881323000000000000000000000000000000",
-   "entry": 0.33,
-   "held": 49999.9999,
+  "794687097928501443690019454041531643023092681808726967544271267116246630400": {
+   "bet_at": 1798763976,
+   "condition": "0x01c1c6e6b70fb3c631ad3a2547817c20a5000000000000000000000000000000",
+   "entry": 0.57,
+   "held": 196974.5327,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
-   "market": "Spurs vs. Hornets",
-   "opened": 1798746194,
-   "outcome": "Hornets",
+   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
+   "market": "Winnipeg Jets vs. Calgary Flames",
+   "opened": 1798765064,
+   "outcome": "Winnipeg Jets",
    "proceeds": 0.0,
-   "shares": 30.3030303030303,
-   "starts": "2026-12-31T18:00:00Z",
-   "tier": "GOOD",
-   "token": "711805341140927561944764806136089679437989350488922264641086866326393192449",
+   "shares": 17.54385964912281,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "794687097928501443690019454041531643023092681808726967544271267116246630400",
    "traders": {
-    "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": {
-     "name": "skk1ch"
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
     }
    }
   },
-  "769389985873311223300679911824292805970733086722330688200942112499143016448": {
-   "bet_at": 1798738746,
-   "condition": "0x01b37594adc4ea5f9e27eb23e3fbc4b0e9000000000000000000000000000000",
-   "entry": 0.25,
-   "held": 559773.4499,
+  "821896621050127188706700849748500086460564845899438900464620487725505576960": {
+   "bet_at": 1798764316,
+   "condition": "0x01d12d5005314b12e107c4b19aa4788cf5000000000000000000000000000000",
+   "entry": 0.44,
+   "held": 140484.0,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
-   "market": "Spread: Spurs (-9.5)",
-   "opened": 1798746196,
-   "outcome": "Spurs",
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Heat vs. Thunder",
+   "opened": 1798765064,
+   "outcome": "Heat",
    "proceeds": 0.0,
-   "shares": 40.0,
-   "starts": "2026-12-31T18:00:00Z",
+   "shares": 22.727272727272727,
+   "starts": "2027-01-01T01:00:00Z",
    "tier": "OTHER",
-   "token": "769389985873311223300679911824292805970733086722330688200942112499143016448",
+   "token": "821896621050127188706700849748500086460564845899438900464620487725505576960",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  "868543381732142050183114768136098254507274339044564497904398098931109593088": {
+   "bet_at": 1798764073,
+   "condition": "0x01eb9400895e6e29beefc7a4d4b7f84d32000000000000000000000000000000",
+   "entry": 0.34,
+   "held": 12202.03,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
+   "market": "Spread: Winnipeg Jets (-1.5)",
+   "opened": 1798765064,
+   "outcome": "Winnipeg Jets",
+   "proceeds": 0.0,
+   "shares": 29.41176470588235,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "868543381732142050183114768136098254507274339044564497904398098931109593088",
    "traders": {
     "0x492442eab586f242b53bda933fd5de859c8a3782": {
      "name": "0x4924\u20263782"
