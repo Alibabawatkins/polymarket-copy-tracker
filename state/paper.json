@@ -2910,6 +2910,121 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798764589,
+   "closed_at": 1798832489,
+   "condition": "0x010e24751f682b5eaf939a2f16166568c5000000000000000000000000000000",
+   "entry": 0.51,
+   "held": 215008.2743,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Spread: Thunder (-2.5)",
+   "opened": 1798765063,
+   "outcome": "Heat",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "477300327979942138812909364377141808064167407104387559573888082030691876865",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798763530,
+   "closed_at": 1798832489,
+   "condition": "0x01b64560b911751b064887fd2fbe97f865000000000000000000000000000000",
+   "entry": 0.55,
+   "held": 312960.6669,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Heat vs. Thunder: O/U 226.5",
+   "opened": 1798765065,
+   "outcome": "Under",
+   "proceeds": 18.18181818181818,
+   "profit": 8.18,
+   "shares": 0.0,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "774357842515696466158924094996051729493420100698519089200692676725594652673",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798763976,
+   "closed_at": 1798832490,
+   "condition": "0x01c1c6e6b70fb3c631ad3a2547817c20a5000000000000000000000000000000",
+   "entry": 0.57,
+   "held": 196974.5327,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
+   "market": "Winnipeg Jets vs. Calgary Flames",
+   "opened": 1798765064,
+   "outcome": "Winnipeg Jets",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "794687097928501443690019454041531643023092681808726967544271267116246630400",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798764316,
+   "closed_at": 1798832490,
+   "condition": "0x01d12d5005314b12e107c4b19aa4788cf5000000000000000000000000000000",
+   "entry": 0.44,
+   "held": 140484.0,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market": "Heat vs. Thunder",
+   "opened": 1798765064,
+   "outcome": "Heat",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "821896621050127188706700849748500086460564845899438900464620487725505576960",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  },
+  {
+   "bet_at": 1798764073,
+   "closed_at": 1798832490,
+   "condition": "0x01eb9400895e6e29beefc7a4d4b7f84d32000000000000000000000000000000",
+   "entry": 0.34,
+   "held": 12202.03,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
+   "market": "Spread: Winnipeg Jets (-1.5)",
+   "opened": 1798765064,
+   "outcome": "Winnipeg Jets",
+   "proceeds": 0.0,
+   "profit": -10.0,
+   "shares": 0.0,
+   "starts": "2027-01-01T01:00:00Z",
+   "tier": "OTHER",
+   "token": "868543381732142050183114768136098254507274339044564497904398098931109593088",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
@@ -3251,105 +3366,21 @@
   }
  ],
  "positions": {
-  "477300327979942138812909364377141808064167407104387559573888082030691876865": {
-   "bet_at": 1798764589,
-   "condition": "0x010e24751f682b5eaf939a2f16166568c5000000000000000000000000000000",
-   "entry": 0.51,
-   "held": 215008.2743,
+  "882710676967781263213639206656001418587707179399342290547310041936827514881": {
+   "bet_at": 1798831696,
+   "condition": "0x01f398b6b90d9561b76d2f045c063bb980000000000000000000000000000000",
+   "entry": 0.48,
+   "held": 91329.09,
    "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
-   "market": "Spread: Thunder (-2.5)",
-   "opened": 1798765063,
-   "outcome": "Heat",
+   "link": "https://polymarket.com/event/nhl-bos-chi-2027-01-01",
+   "market": "Boston Bruins vs. Chicago Blackhawks",
+   "opened": 1798832502,
+   "outcome": "Chicago Blackhawks",
    "proceeds": 0.0,
-   "shares": 19.607843137254903,
-   "starts": "2027-01-01T01:00:00Z",
+   "shares": 20.833333333333336,
+   "starts": "2027-01-01T20:00:00Z",
    "tier": "OTHER",
-   "token": "477300327979942138812909364377141808064167407104387559573888082030691876865",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "774357842515696466158924094996051729493420100698519089200692676725594652673": {
-   "bet_at": 1798763530,
-   "condition": "0x01b64560b911751b064887fd2fbe97f865000000000000000000000000000000",
-   "entry": 0.55,
-   "held": 312960.6669,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
-   "market": "Heat vs. Thunder: O/U 226.5",
-   "opened": 1798765065,
-   "outcome": "Under",
-   "proceeds": 0.0,
-   "shares": 18.18181818181818,
-   "starts": "2027-01-01T01:00:00Z",
-   "tier": "OTHER",
-   "token": "774357842515696466158924094996051729493420100698519089200692676725594652673",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "794687097928501443690019454041531643023092681808726967544271267116246630400": {
-   "bet_at": 1798763976,
-   "condition": "0x01c1c6e6b70fb3c631ad3a2547817c20a5000000000000000000000000000000",
-   "entry": 0.57,
-   "held": 196974.5327,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
-   "market": "Winnipeg Jets vs. Calgary Flames",
-   "opened": 1798765064,
-   "outcome": "Winnipeg Jets",
-   "proceeds": 0.0,
-   "shares": 17.54385964912281,
-   "starts": "2027-01-01T01:00:00Z",
-   "tier": "OTHER",
-   "token": "794687097928501443690019454041531643023092681808726967544271267116246630400",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "821896621050127188706700849748500086460564845899438900464620487725505576960": {
-   "bet_at": 1798764316,
-   "condition": "0x01d12d5005314b12e107c4b19aa4788cf5000000000000000000000000000000",
-   "entry": 0.44,
-   "held": 140484.0,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
-   "market": "Heat vs. Thunder",
-   "opened": 1798765064,
-   "outcome": "Heat",
-   "proceeds": 0.0,
-   "shares": 22.727272727272727,
-   "starts": "2027-01-01T01:00:00Z",
-   "tier": "OTHER",
-   "token": "821896621050127188706700849748500086460564845899438900464620487725505576960",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  },
-  "868543381732142050183114768136098254507274339044564497904398098931109593088": {
-   "bet_at": 1798764073,
-   "condition": "0x01eb9400895e6e29beefc7a4d4b7f84d32000000000000000000000000000000",
-   "entry": 0.34,
-   "held": 12202.03,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
-   "market": "Spread: Winnipeg Jets (-1.5)",
-   "opened": 1798765064,
-   "outcome": "Winnipeg Jets",
-   "proceeds": 0.0,
-   "shares": 29.41176470588235,
-   "starts": "2027-01-01T01:00:00Z",
-   "tier": "OTHER",
-   "token": "868543381732142050183114768136098254507274339044564497904398098931109593088",
+   "token": "882710676967781263213639206656001418587707179399342290547310041936827514881",
    "traders": {
     "0x492442eab586f242b53bda933fd5de859c8a3782": {
      "name": "0x4924\u20263782"
