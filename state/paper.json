@@ -1,5 +1,5 @@
 {
- "cash": 953.1808078866902,
+ "cash": 923.1808078866902,
  "closed": [
   {
    "bet_at": 1797636910,
@@ -3052,6 +3052,30 @@
  ],
  "log": [
   {
+   "detail": "1 unit ($10) at 63\u00a2 (they paid 60\u00a2) \u00b7 432x their usual size \u00b7 xtxpleasecallme",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/lal-rso-osa-2027-01-02",
+   "market": "Will CA Osasuna win on 2027-01-02?",
+   "outcome": "No",
+   "times": "Game started Sat Jan 2, 12:30 PM ET \u00b7 They bet Sat Jan 2, 12:59 PM ET"
+  },
+  {
+   "detail": "1 unit ($10) at 46\u00a2 (they paid 75\u00a2) \u00b7 138x their usual size \u00b7 xtxpleasecallme",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/es2-vld-bur-2027-01-02",
+   "market": "Will Real Valladolid CF win on 2027-01-02?",
+   "outcome": "Yes",
+   "times": "Game started Sat Jan 2, 12:30 PM ET \u00b7 They bet Sat Jan 2, 12:58 PM ET"
+  },
+  {
+   "detail": "1 unit ($10) at 25\u00a2 (they paid 51\u00a2) \u00b7 247x their usual size \u00b7 xtxpleasecallme",
+   "kind": "GOOD",
+   "link": "https://polymarket.com/event/sea-rom-fro-2027-01-02-more-markets",
+   "market": "Spread: AS Roma (-1.5)",
+   "outcome": "AS Roma",
+   "times": "Game started Sat Jan 2, 12:00 PM ET \u00b7 They bet Sat Jan 2, 12:01 PM ET"
+  },
+  {
    "detail": "-10.00",
    "kind": "LOST",
    "link": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
@@ -3388,7 +3412,92 @@
    "times": "Game started Fri Dec 18, 7:00 PM ET \u00b7 They bet Fri Dec 18, 6:46 PM ET"
   }
  ],
- "positions": {},
+ "positions": {
+  "1048070858164292333244809050388876372804240706250626634367984025759375163392": {
+   "bet_at": 1798912727,
+   "condition": "0x02512fe4bc0e3ee3ada5b0e6efb5c33e22000300000000000000000000000000",
+   "entry": 0.46,
+   "held": 2765.027,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/es2-vld-bur-2027-01-02",
+   "market": "Will Real Valladolid CF win on 2027-01-02?",
+   "opened": 1798913286,
+   "outcome": "Yes",
+   "proceeds": 0.0,
+   "shares": 21.73913043478261,
+   "starts": "2027-01-02T17:30:00Z",
+   "tier": "GOOD",
+   "token": "1048070858164292333244809050388876372804240706250626634367984025759375163392",
+   "traders": {
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
+     "name": "xtxpleasecallme"
+    }
+   }
+  },
+  "1322791042586806699154413806839159829712281028131183072829455407762724880897": {
+   "bet_at": 1798912775,
+   "condition": "0x02ecac56b65e049f56357c99280520465d000300000000000000000000000200",
+   "entry": 0.63,
+   "held": 10766.5013,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/lal-rso-osa-2027-01-02",
+   "market": "Will CA Osasuna win on 2027-01-02?",
+   "opened": 1798913286,
+   "outcome": "No",
+   "proceeds": 0.0,
+   "shares": 15.873015873015873,
+   "starts": "2027-01-02T17:30:00Z",
+   "tier": "GOOD",
+   "token": "1322791042586806699154413806839159829712281028131183072829455407762724880897",
+   "traders": {
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
+     "name": "xtxpleasecallme"
+    }
+   }
+  },
+  "650455400129744377391430398779001853993189745445337641408178868432706469888": {
+   "bet_at": 1798909304,
+   "condition": "0x0170250bb586fc21b281d3ff3776967fd1000000000000000000000000000000",
+   "entry": 0.25,
+   "held": 7224.5,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/sea-rom-fro-2027-01-02-more-markets",
+   "market": "Spread: AS Roma (-1.5)",
+   "opened": 1798913286,
+   "outcome": "AS Roma",
+   "proceeds": 0.0,
+   "shares": 40.0,
+   "starts": "2027-01-02T17:00:00Z",
+   "tier": "GOOD",
+   "token": "650455400129744377391430398779001853993189745445337641408178868432706469888",
+   "traders": {
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": {
+     "name": "xtxpleasecallme"
+    }
+   }
+  },
+  "849604313198600350365246619517971604238167230741134398059690527863865344000": {
+   "bet_at": 1798912219,
+   "condition": "0x01e0dbe77111293e0df6067308531d91ed000000000000000000000000000000",
+   "entry": 0.56,
+   "held": 125116.8999,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nba-cle-cha-2027-01-02",
+   "market": "Cavaliers vs. Hornets",
+   "opened": 1798913285,
+   "outcome": "Cavaliers",
+   "proceeds": 0.0,
+   "shares": 17.857142857142854,
+   "starts": "2027-01-02T18:00:00Z",
+   "tier": "OTHER",
+   "token": "849604313198600350365246619517971604238167230741134398059690527863865344000",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
+  }
+ },
  "report_day": "2026-12-29",
  "since": 1797628600,
  "start": 1000
