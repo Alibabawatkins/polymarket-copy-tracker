@@ -3025,6 +3025,29 @@
      "name": "0x4924\u20263782"
     }
    }
+  },
+  {
+   "bet_at": 1798831696,
+   "closed_at": 1798851377,
+   "condition": "0x01f398b6b90d9561b76d2f045c063bb980000000000000000000000000000000",
+   "entry": 0.48,
+   "held": 91329.09,
+   "invested": 10.0,
+   "link": "https://polymarket.com/event/nhl-bos-chi-2027-01-01",
+   "market": "Boston Bruins vs. Chicago Blackhawks",
+   "opened": 1798832502,
+   "outcome": "Chicago Blackhawks",
+   "proceeds": 20.833333333333336,
+   "profit": 10.83,
+   "shares": 0.0,
+   "starts": "2027-01-01T20:00:00Z",
+   "tier": "OTHER",
+   "token": "882710676967781263213639206656001418587707179399342290547310041936827514881",
+   "traders": {
+    "0x492442eab586f242b53bda933fd5de859c8a3782": {
+     "name": "0x4924\u20263782"
+    }
+   }
   }
  ],
  "log": [
@@ -3365,29 +3388,7 @@
    "times": "Game started Fri Dec 18, 7:00 PM ET \u00b7 They bet Fri Dec 18, 6:46 PM ET"
   }
  ],
- "positions": {
-  "882710676967781263213639206656001418587707179399342290547310041936827514881": {
-   "bet_at": 1798831696,
-   "condition": "0x01f398b6b90d9561b76d2f045c063bb980000000000000000000000000000000",
-   "entry": 0.48,
-   "held": 91329.09,
-   "invested": 10.0,
-   "link": "https://polymarket.com/event/nhl-bos-chi-2027-01-01",
-   "market": "Boston Bruins vs. Chicago Blackhawks",
-   "opened": 1798832502,
-   "outcome": "Chicago Blackhawks",
-   "proceeds": 0.0,
-   "shares": 20.833333333333336,
-   "starts": "2027-01-01T20:00:00Z",
-   "tier": "OTHER",
-   "token": "882710676967781263213639206656001418587707179399342290547310041936827514881",
-   "traders": {
-    "0x492442eab586f242b53bda933fd5de859c8a3782": {
-     "name": "0x4924\u20263782"
-    }
-   }
-  }
- },
+ "positions": {},
  "report_day": "2026-12-29",
  "since": 1797628600,
  "start": 1000
